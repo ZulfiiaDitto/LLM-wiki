@@ -1,0 +1,1105 @@
+{
+ "ada_s10/ada_s10_01_screening-and-diagnosis.md": {
+  "description": "This page covers screening and diagnosis of hypertension in patients with diabetes, recommending regular blood pressure measurement, confirmation of elevated readings, and home monitoring after education to improve diagnosis and management.",
+  "terms": [
+   "hypertension screening",
+   "blood pressure measurement",
+   "diagnosis of hypertension",
+   "home blood pressure monitoring",
+   "ambulatory blood pressure monitoring",
+   "white coat hypertension",
+   "masked hypertension",
+   "postural blood pressure changes",
+   "autonomic neuropathy",
+   "blood pressure goals",
+   "elevated blood pressure",
+   "cardiovascular disease"
+  ]
+ },
+ "ada_s10/ada_s10_02_treatment-goals.md": {
+  "description": "This page covers blood pressure treatment goals for people with diabetes and hypertension, recommending individualized targets generally <130/80 mmHg, with <120 mmHg systolic for high cardiovascular or kidney risk patients.",
+  "terms": [
+   "diabetes hypertension treatment",
+   "blood pressure goals",
+   "systolic BP <130 mmHg",
+   "intensive BP control",
+   "cardiovascular risk",
+   "kidney risk",
+   "BPROAD trial",
+   "ESPRIT trial",
+   "SPRINT trial",
+   "ACCORD BP trial",
+   "type 1 diabetes BP goals",
+   "older adults hypertension"
+  ]
+ },
+ "ada_s10/ada_s10_03_treatment-strategies.md": {
+  "description": "For people with diabetes and blood pressure >120/80 mmHg, the guideline recommends lifestyle interventions including weight loss, DASH diet, sodium reduction, alcohol limitation, increased physical activity, and smoking cessation to manage hypertension.",
+  "terms": [
+   "hypertension",
+   "blood pressure management",
+   "diabetes",
+   "lifestyle intervention",
+   "DASH diet",
+   "sodium restriction",
+   "weight loss",
+   "physical activity",
+   "alcohol consumption",
+   "smoking cessation",
+   "digital health platforms",
+   "mildly elevated blood pressure"
+  ]
+ },
+ "ada_s10/ada_s10_04_pharmacologic-interventions-recommendations.md": {
+  "description": "This page covers pharmacologic blood pressure management in people with diabetes, recommending initiation, drug choices, monitoring, and special considerations including pregnancy and kidney disease to reduce cardiovascular and renal risks.",
+  "terms": [
+   "hypertension",
+   "blood pressure targets",
+   "ACE inhibitors",
+   "angiotensin receptor blockers",
+   "albuminuria",
+   "multiple-drug therapy",
+   "hyperkalemia monitoring",
+   "acute kidney injury",
+   "pregnancy contraindications",
+   "childbearing potential",
+   "diuretics",
+   "cardiovascular risk reduction"
+  ]
+ },
+ "ada_s10/ada_s10_05_resistant-hypertension-recommendation.md": {
+  "description": "Patients with hypertension uncontrolled on three antihypertensive drugs including a diuretic should be considered for mineralocorticoid receptor antagonist (MRA) therapy.",
+  "terms": [
+   "resistant hypertension",
+   "hypertension",
+   "blood pressure goals",
+   "antihypertensive medications",
+   "diuretic",
+   "mineralocorticoid receptor antagonist",
+   "MRA therapy"
+  ]
+ },
+ "ada_s10/ada_s10_06_ongoing-therapy-and-monitoring-with-lipid-panel.md": {
+  "description": "Adults with diabetes or prediabetes should have lipid profiles at diagnosis, regularly during follow-up, and when starting or adjusting statin therapy to monitor treatment efficacy and adherence.",
+  "terms": [
+   "lipid management",
+   "lipid profile",
+   "diabetes",
+   "prediabetes",
+   "statin therapy",
+   "LDL cholesterol monitoring",
+   "lipid panel frequency",
+   "therapy monitoring",
+   "dose titration",
+   "statin side effects",
+   "medication adherence"
+  ]
+ },
+ "ada_s10/ada_s10_07_primary-prevention.md": {
+  "description": "This page covers statin and alternative lipid-lowering treatments for primary prevention of cardiovascular disease in people with diabetes, with recommendations based on age, risk factors, and statin tolerance.",
+  "terms": [
+   "statin therapy",
+   "primary prevention",
+   "diabetes",
+   "moderate-intensity statin",
+   "high-intensity statin",
+   "ASCVD risk factors",
+   "LDL cholesterol goals",
+   "ezetimibe",
+   "PCSK9 inhibitors",
+   "bempedoic acid",
+   "statin intolerance",
+   "lipid-lowering therapy in pregnancy"
+  ]
+ },
+ "ada_s10/ada_s10_08_secondary-prevention.md": {
+  "description": "For people with diabetes and atherosclerotic cardiovascular disease (ASCVD), the page recommends high-intensity statin therapy aiming for significant LDL cholesterol reduction, with alternative lipid-lowering options if statins are not tolerated.",
+  "terms": [
+   "diabetes",
+   "ASCVD",
+   "secondary prevention",
+   "high-intensity statin therapy",
+   "LDL cholesterol reduction",
+   "ezetimibe",
+   "PCSK9 inhibitors",
+   "statin intolerance",
+   "bempedoic acid",
+   "inclisiran",
+   "cholesterol-lowering therapy"
+  ]
+ },
+ "ada_s10/ada_s10_09_treatment-of-other-lipoprotein-fractions-or-goals.md": {
+  "description": "This page covers adults with hypertriglyceridemia and cardiovascular risk, recommending lifestyle changes, evaluation for secondary causes, statin therapy, and considering icosapent ethyl for elevated triglycerides despite statins; it advises against statin-fibrate or statin-niacin combinations for cardiovascular risk reduction.",
+  "terms": [
+   "hypertriglyceridemia",
+   "fasting triglycerides",
+   "secondary causes",
+   "lifestyle intervention",
+   "statin therapy",
+   "icosapent ethyl",
+   "cardiovascular risk",
+   "fibrate therapy",
+   "niacin therapy",
+   "ASCVD",
+   "REDUCE-IT trial",
+   "type 2 diabetes"
+  ]
+ },
+ "ada_s10/ada_s10_10_other-combination-therapy.md": {
+  "description": "For patients on statin therapy, adding fibrates, niacin, or n-3 fatty acid supplements is not recommended due to lack of additional cardiovascular risk reduction.",
+  "terms": [
+   "statin therapy",
+   "fibrate",
+   "niacin",
+   "n-3 fatty acids",
+   "combination therapy",
+   "cardiovascular risk reduction",
+   "dietary supplements",
+   "additional therapy",
+   "cardiovascular disease",
+   "risk management"
+  ]
+ },
+ "ada_s10/ada_s10_11_antiplatelet-agents-recommendations.md": {
+  "description": "For patients with diabetes and cardiovascular disease, the page recommends aspirin or alternative antiplatelet therapies for secondary prevention, dual therapy duration decisions, combination therapy for stable artery disease, and cautious aspirin use for primary prevention.",
+  "terms": [
+   "aspirin therapy",
+   "secondary prevention",
+   "diabetes",
+   "atherosclerotic cardiovascular disease",
+   "clopidogrel",
+   "dual antiplatelet therapy",
+   "P2Y12 inhibitor",
+   "acute coronary syndrome",
+   "acute ischemic stroke",
+   "transient ischemic attack",
+   "rivaroxaban",
+   "primary prevention",
+   "bleeding risk"
+  ]
+ },
+ "ada_s10/ada_s10_12_screening.md": {
+  "description": "This page covers cardiovascular disease screening recommendations for asymptomatic individuals and adults with diabetes, advising against routine CAD screening but recommending targeted tests based on symptoms, natriuretic peptides, and PAD risk factors.",
+  "terms": [
+   "cardiovascular disease screening",
+   "coronary artery disease screening",
+   "asymptomatic individuals",
+   "diabetes and heart failure screening",
+   "natriuretic peptides",
+   "echocardiography",
+   "ankle-brachial index",
+   "peripheral artery disease",
+   "ASCVD risk factors",
+   "cardiac symptoms",
+   "microvascular disease",
+   "foot complications"
+  ]
+ },
+ "ada_s10/ada_s10_13_treatment.md": {
+  "description": "This page covers treatment recommendations for people with type 2 diabetes and cardiovascular disease, heart failure, or chronic kidney disease, emphasizing use of SGLT2 inhibitors, GLP-1 receptor agonists, MRAs, ACE inhibitors, and \u03b2-blockers to reduce cardiovascular and kidney risks.",
+  "terms": [
+   "type 2 diabetes",
+   "cardiovascular disease",
+   "SGLT2 inhibitors",
+   "GLP-1 receptor agonists",
+   "heart failure",
+   "chronic kidney disease",
+   "mineralocorticoid receptor antagonists",
+   "ACE inhibitors",
+   "ARB therapy",
+   "\u03b2-blockers",
+   "diabetic ketoacidosis",
+   "ketone measurement"
+  ]
+ },
+ "ada_s11/ada_s11_01_assessment-of-albuminuria-and-estimated-glomerular-filtratio.md": {
+  "description": "Recommends annual UACR and eGFR assessment in type 1 diabetes \u22655 years and all type 2 diabetes; CKD patients monitored 1\u20134 times/year by albuminuria and eGFR based on disease stage.",
+  "terms": [
+   "albuminuria",
+   "urine albumin-to-creatinine ratio",
+   "UACR",
+   "estimated glomerular filtration rate",
+   "eGFR",
+   "type 1 diabetes",
+   "type 2 diabetes",
+   "chronic kidney disease",
+   "CKD monitoring frequency",
+   "CKD-EPI creatinine equation",
+   "cystatin C",
+   "kidney function assessment"
+  ]
+ },
+ "ada_s11/ada_s11_02_surveillance-recommendation.md": {
+  "description": "For patients with chronic kidney disease and albuminuria \u2265300 mg/g, aim to reduce urinary albumin by \u226530% to slow disease progression.",
+  "terms": [
+   "chronic kidney disease",
+   "CKD",
+   "albuminuria",
+   "urinary albumin",
+   "albuminuria \u2265300 mg/g",
+   "reduce urinary albumin",
+   "CKD progression",
+   "albumin reduction target",
+   "surveillance",
+   "risk management"
+  ]
+ },
+ "ada_s11/ada_s11_03_nutrition.md": {
+  "description": "For patients with stage G3-G5 non-dialysis CKD, protein intake of 0.8 g/kg/day is recommended to slow GFR decline; dialysis patients should consider higher protein intake to prevent protein-energy wasting; sodium and potassium intake should be individualized.",
+  "terms": [
+   "chronic kidney disease",
+   "CKD stage G3-G5",
+   "protein intake",
+   "non-dialysis CKD",
+   "dialysis protein needs",
+   "protein-energy wasting",
+   "sodium restriction",
+   "potassium management",
+   "nutrition therapy",
+   "registered dietitian",
+   "GFR decline",
+   "cardiovascular risk"
+  ]
+ },
+ "ada_s11/ada_s11_04_glycemic-goals.md": {
+  "description": "For people with type 1 or type 2 diabetes and chronic kidney disease, optimize glucose management to reduce CKD risk or slow progression, balancing intensive glycemic control benefits with hypoglycemia risks and using alternative glycemic markers in advanced CKD.",
+  "terms": [
+   "glycemic goals",
+   "intensive glucose lowering",
+   "type 1 diabetes",
+   "type 2 diabetes",
+   "chronic kidney disease",
+   "A1C targets",
+   "hypoglycemia risk",
+   "glycated albumin",
+   "fructosamine",
+   "eGFR outcomes",
+   "glucose-lowering therapies",
+   "CKD progression"
+  ]
+ },
+ "ada_s11/ada_s11_05_blood-pressure-and-use-of-ace-inhibitors-and-angiotensin-rec.md": {
+  "description": "This page covers blood pressure management and use of ACE inhibitors or ARBs in people with diabetes and CKD, recommending BP <130/80 mmHg and ACEi/ARB therapy for albuminuria to slow CKD progression and reduce cardiovascular events.",
+  "terms": [
+   "chronic kidney disease",
+   "CKD",
+   "blood pressure control",
+   "ACE inhibitors",
+   "angiotensin receptor blockers",
+   "albuminuria",
+   "UACR",
+   "eGFR",
+   "hypertension",
+   "diabetes",
+   "renin-angiotensin system blockade",
+   "blood pressure variability"
+  ]
+ },
+ "ada_s11/ada_s11_06_direct-kidney-effects-of-glucose-lowering-medications.md": {
+  "description": "For people with type 2 diabetes and CKD, the page recommends SGLT2 inhibitors and GLP-1 receptor agonists to reduce CKD progression and cardiovascular risk through direct kidney-protective effects beyond glycemic control.",
+  "terms": [
+   "type 2 diabetes",
+   "chronic kidney disease",
+   "SGLT2 inhibitors",
+   "GLP-1 receptor agonists",
+   "kidney protection",
+   "CKD progression",
+   "cardiovascular risk",
+   "eGFR threshold",
+   "non-glycemic mechanisms",
+   "oxidative stress reduction",
+   "anti-inflammatory effects",
+   "albuminuria reduction"
+  ]
+ },
+ "ada_s11/ada_s11_07_kidney-and-cardiovascular-outcomes-of-mineralocorticoid-rece.md": {
+  "description": "Recommends nonsteroidal mineralocorticoid receptor antagonists to reduce CKD progression and cardiovascular events in people with CKD and albuminuria, with potassium monitoring after initiation.",
+  "terms": [
+   "mineralocorticoid receptor antagonists",
+   "nonsteroidal MRA",
+   "finerenone",
+   "chronic kidney disease",
+   "CKD progression",
+   "cardiovascular outcomes",
+   "albuminuria",
+   "hyperkalemia",
+   "eGFR threshold",
+   "FIDELIO-DKD trial",
+   "FIGARO-DKD trial",
+   "FIDELITY pooled analysis"
+  ]
+ },
+ "ada_s11/ada_s11_08_combination-therapy-considerations-to-optimize-kidney-and-ca.md": {
+  "description": "Adults with type 2 diabetes and CKD (eGFR 30\u201390, UACR \u2265100 mg/g) on RAS inhibitors may benefit from combination therapy with SGLT2 inhibitors, nonsteroidal MRAs, and/or GLP-1 RAs to reduce kidney and cardiovascular risks.",
+  "terms": [
+   "type 2 diabetes",
+   "chronic kidney disease",
+   "SGLT2 inhibitors",
+   "nonsteroidal MRA",
+   "finerenone",
+   "GLP-1 receptor agonists",
+   "combination therapy",
+   "albuminuria",
+   "eGFR",
+   "RAS blockade",
+   "cardiovascular risk",
+   "kidney outcomes"
+  ]
+ },
+ "ada_s11/ada_s11_09_use-of-kidney-protective-medications-in-pregnancy.md": {
+  "description": "This page covers pregnant individuals or those of childbearing potential with kidney disease, recommending avoidance of certain kidney-protective medications harmful in pregnancy and use of safer antihypertensives instead.",
+  "terms": [
+   "kidney-protective medications",
+   "pregnancy",
+   "ACE inhibitors",
+   "ARBs",
+   "direct renin inhibitors",
+   "MRAs",
+   "SGLT2 inhibitors",
+   "neprilysin inhibitors",
+   "methyldopa",
+   "labetalol",
+   "nifedipine",
+   "hypertension management in pregnancy"
+  ]
+ },
+ "ada_s11/ada_s11_10_treatment-for-severe-chronic-kidney-disease-and-kidney-failu.md": {
+  "description": "This page covers treatment recommendations for individuals with severe chronic kidney disease (eGFR <20) and those on dialysis, endorsing continued use of SGLT2 inhibitors and GLP-1\u2013based therapies for CKD progression, cardiovascular benefits, and mortality reduction.",
+  "terms": [
+   "severe chronic kidney disease",
+   "eGFR <20 mL/min/1.73 m2",
+   "SGLT2 inhibitors",
+   "CKD progression",
+   "cardiovascular benefits",
+   "dialysis",
+   "GLP-1\u2013based therapy",
+   "kidney failure",
+   "mortality reduction",
+   "weight management dialysis",
+   "cardiovascular risk dialysis",
+   "exenatide lixisenatide contraindications"
+  ]
+ },
+ "ada_s11/ada_s11_11_referral-to-a-nephrologist.md": {
+  "description": "Recommends nephrologist referral for diabetic patients with rapidly rising UACR, declining eGFR, advanced CKD (eGFR <30), uncertain kidney disease cause, or difficult management issues to improve care and delay dialysis.",
+  "terms": [
+   "diabetes",
+   "chronic kidney disease",
+   "nephrologist referral",
+   "urinary albumin-to-creatinine ratio",
+   "eGFR",
+   "kidney replacement therapy",
+   "anemia",
+   "secondary hyperparathyroidism",
+   "resistant hypertension",
+   "metabolic bone disease",
+   "electrolyte disturbances",
+   "CKD stage G4"
+  ]
+ },
+ "ada_s9/ada_s9_01_pharmacologic-therapy-for-adults-with-type2-diabetes-recomme.md": {
+  "description": "This page covers pharmacologic treatment recommendations for adults with type 2 diabetes, emphasizing individualized, comorbidity-informed medication choices to optimize glycemic control, cardiovascular, kidney, liver outcomes, and weight management.",
+  "terms": [
+   "type 2 diabetes",
+   "glucose-lowering medications",
+   "shared decision-making",
+   "cardiovascular disease",
+   "SGLT2 inhibitors",
+   "GLP-1 receptor agonists",
+   "heart failure",
+   "chronic kidney disease",
+   "metabolic dysfunction-associated steatohepatitis",
+   "insulin therapy",
+   "combination therapy",
+   "hypoglycemia risk"
+  ]
+ },
+ "ada_s9/ada_s9_02_glucose-lowering-therapy-for-people-with-cardiovascular-dise.md": {
+  "description": "For adults with type 2 diabetes and cardiovascular disease or risk factors, recommends SGLT2 inhibitors and/or GLP-1 receptor agonists for cardiovascular, heart failure, and kidney benefits, independent of A1C levels.",
+  "terms": [
+   "type 2 diabetes",
+   "cardiovascular disease",
+   "ASCVD risk",
+   "SGLT2 inhibitors",
+   "GLP-1 receptor agonists",
+   "heart failure",
+   "chronic kidney disease",
+   "glycemic goals",
+   "hypoglycemia risk",
+   "GRADE trial",
+   "cardiovascular benefits",
+   "obesity with HFpEF"
+  ]
+ },
+ "ada_s9/ada_s9_03_glucose-lowering-therapy-for-people-with-chronic-kidney-dise.md": {
+  "description": "This page covers glucose-lowering therapy recommendations for adults with type 2 diabetes and chronic kidney disease, emphasizing medication choices based on kidney function, safety, efficacy, and impact on CKD progression and cardiovascular outcomes.",
+  "terms": [
+   "type 2 diabetes",
+   "chronic kidney disease",
+   "glucose-lowering therapy",
+   "GLP-1 receptor agonists",
+   "SGLT2 inhibitors",
+   "eGFR thresholds",
+   "metformin dosing",
+   "hypoglycemia risk",
+   "kidney outcomes",
+   "cardiovascular risk",
+   "insulin and sulfonylureas",
+   "tirzepatide"
+  ]
+ },
+ "aha_acc/aha_acc_01_1-4-scope-of-the-guideline.md": {
+  "description": "This guideline covers adults with hypertension without clinical cardiovascular disease, recommending use of the PREVENT risk equation to guide initiation and goals of antihypertensive therapy.",
+  "terms": [
+   "hypertension",
+   "blood pressure management",
+   "PREVENT risk equation",
+   "pooled cohort equations",
+   "cardiovascular disease risk",
+   "antihypertensive therapy initiation",
+   "risk-based treatment",
+   "chronic kidney disease",
+   "social deprivation index",
+   "clinical cardiovascular disease exclusion",
+   "blood pressure thresholds",
+   "guideline scope"
+  ]
+ },
+ "aha_acc/aha_acc_02_5-2-2-bp-treatment-threshold-and-the-use-of-cvd-risk-estimat.md": {
+  "description": "This page covers adults with hypertension, recommending initiation of antihypertensive medication based on BP thresholds and cardiovascular disease (CVD) risk estimated by PREVENT to reduce CVD events and mortality.",
+  "terms": [
+   "hypertension",
+   "blood pressure treatment threshold",
+   "systolic blood pressure",
+   "diastolic blood pressure",
+   "cardiovascular disease risk",
+   "PREVENT risk estimation",
+   "clinical cardiovascular disease",
+   "diabetes",
+   "chronic kidney disease",
+   "lifestyle intervention",
+   "secondary prevention",
+   "risk-based antihypertensive therapy"
+  ]
+ },
+ "aha_acc/aha_acc_03_5-2-3-initial-medication-selection-for-treatment-of-primary.md": {
+  "description": "Adults with primary hypertension initiating drug therapy are recommended first-line treatment with thiazide-type diuretics, long-acting dihydropyridine CCB, ACE inhibitors, or ARBs to prevent cardiovascular disease.",
+  "terms": [
+   "primary hypertension",
+   "initial antihypertensive therapy",
+   "thiazide-type diuretics",
+   "long-acting dihydropyridine calcium channel blockers",
+   "ACE inhibitors",
+   "angiotensin receptor blockers",
+   "cardiovascular disease prevention",
+   "blood pressure lowering",
+   "heart failure prevention",
+   "stroke prevention",
+   "beta blockers secondary use",
+   "comorbidities consideration"
+  ]
+ },
+ "aha_acc/aha_acc_04_5-2-4-choice-of-initial-monotherapy-versus-initial-combinati.md": {
+  "description": "This page covers adults with stage 1 and stage 2 hypertension, recommending initial combination therapy with two first-line agents for stage 2 and monotherapy for stage 1, while advising against certain drug combinations due to harm.",
+  "terms": [
+   "stage 1 hypertension",
+   "stage 2 hypertension",
+   "initial monotherapy",
+   "initial combination therapy",
+   "single-pill combination",
+   "RAS blockers",
+   "ACE inhibitors",
+   "angiotensin receptor blockers",
+   "thiazide diuretics",
+   "calcium channel blockers",
+   "adverse drug combinations",
+   "blood pressure control"
+  ]
+ },
+ "aha_acc/aha_acc_05_5-2-7-bp-goal-for-patients-with-hypertension.md": {
+  "description": "This page covers BP goals for adults with hypertension, recommending SBP <130 mm Hg (encouraging <120 mm Hg) and DBP <80 mm Hg to reduce cardiovascular risk, with individualized targets based on risk and tolerance.",
+  "terms": [
+   "hypertension",
+   "blood pressure goal",
+   "systolic blood pressure",
+   "diastolic blood pressure",
+   "cardiovascular risk",
+   "intensive antihypertensive therapy",
+   "adverse effects",
+   "shared decision-making",
+   "PREVENT risk score",
+   "clinical trials",
+   "BP measurement",
+   "treatment individualization"
+  ]
+ },
+ "aha_acc/aha_acc_06_5-2-9-kidney-dysfunction-injury.md": {
+  "description": "Patients with kidney dysfunction or injury on antihypertensive therapy should have eGFR monitored after medication changes; RAAS inhibitors may cause a temporary eGFR dip up to 30% without needing discontinuation unless decline persists.",
+  "terms": [
+   "kidney dysfunction",
+   "kidney injury",
+   "eGFR monitoring",
+   "serum creatinine",
+   "RAAS inhibitors",
+   "ACE inhibitors",
+   "ARBs",
+   "MRAs",
+   "eGFR dip",
+   "diuretics",
+   "hypovolemia",
+   "nephrology referral"
+  ]
+ },
+ "aha_acc/aha_acc_07_5-3-1-diabetes.md": {
+  "description": "Adults with type 2 diabetes and hypertension should start antihypertensive treatment at SBP \u2265130 mm Hg and DBP \u226580 mm Hg, aiming for SBP <130 mm Hg and DBP <80 mm Hg, using first-line agents including ACEi or ARB especially with CKD.",
+  "terms": [
+   "type 2 diabetes",
+   "hypertension",
+   "systolic blood pressure target",
+   "diastolic blood pressure target",
+   "antihypertensive drug classes",
+   "ACE inhibitors",
+   "angiotensin receptor blockers",
+   "chronic kidney disease",
+   "albuminuria",
+   "cardiovascular risk",
+   "blood pressure goals",
+   "drug interactions"
+  ]
+ },
+ "aha_acc/aha_acc_08_5-3-8-hypertension-treatment-in-patients-with-ckd.md": {
+  "description": "Adults with hypertension and CKD should target SBP <130 mm Hg; use ACEi or ARB for albuminuria \u226530 mg/g to reduce mortality, CVD, and kidney disease progression, monitoring kidney function and electrolytes.",
+  "terms": [
+   "hypertension CKD treatment",
+   "SBP target <130 mm Hg",
+   "ACE inhibitors CKD",
+   "ARB CKD",
+   "albuminuria",
+   "eGFR",
+   "RAAS inhibitors",
+   "blood pressure control CKD",
+   "hyperkalemia monitoring",
+   "kidney disease progression",
+   "intensive BP lowering",
+   "CKD nondialysis"
+  ]
+ },
+ "aha_acc/aha_acc_09_5-3-8-1-hypertension-after-kidney-transplantation.md": {
+  "description": "This page covers hypertension management in kidney transplant recipients, highlighting its high prevalence, associated risks, and the lack of evidence for specific blood pressure targets or preferred antihypertensive agents in this population.",
+  "terms": [
+   "hypertension after kidney transplantation",
+   "kidney transplant recipients",
+   "masked hypertension",
+   "immunosuppressive medications",
+   "calcineurin inhibitors",
+   "cardiovascular risk",
+   "kidney function decline",
+   "blood pressure targets",
+   "antihypertensive drug classes",
+   "graft loss",
+   "spironolactone trial",
+   "lack of robust evidence"
+  ]
+ },
+ "ng136/ng136_01_annual-blood-pressure-measurement-for-people-with-type-2-dia.md": {
+  "description": "Adults with type 2 diabetes without diagnosed hypertension or renal disease should have annual blood pressure measurements and receive preventive lifestyle advice.",
+  "terms": [
+   "type 2 diabetes",
+   "annual blood pressure measurement",
+   "hypertension diagnosis",
+   "preventive lifestyle advice",
+   "renal disease exclusion",
+   "blood pressure monitoring"
+  ]
+ },
+ "ng136/ng136_02_1-3-assessing-cardiovascular-risk-and-target-organ-damage.md": {
+  "description": "This page covers adults with hypertension, recommending formal cardiovascular risk estimation, urine and blood tests, fundus examination, and ECG to assess cardiovascular risk and target organ damage.",
+  "terms": [
+   "hypertension",
+   "cardiovascular risk assessment",
+   "albumin to creatinine ratio",
+   "haematuria testing",
+   "HbA1C measurement",
+   "electrolytes",
+   "creatinine",
+   "eGFR",
+   "cholesterol",
+   "hypertensive retinopathy",
+   "12-lead ECG",
+   "target organ damage"
+  ]
+ },
+ "ng136/ng136_03_starting-antihypertensive-drug-treatment.md": {
+  "description": "Adults with stage 1 or 2 hypertension, including those under 80, over 80, under 60, and under 40, are advised on when to start antihypertensive drug treatment alongside lifestyle advice, considering cardiovascular risk and frailty.",
+  "terms": [
+   "hypertension treatment",
+   "stage 1 hypertension",
+   "stage 2 hypertension",
+   "cardiovascular risk",
+   "frailty",
+   "multimorbidity",
+   "lifestyle advice",
+   "shared decision making",
+   "secondary hypertension evaluation",
+   "older adults hypertension",
+   "younger adults hypertension",
+   "antihypertensive drugs"
+  ]
+ },
+ "ng136/ng136_04_monitoring-treatment-and-blood-pressure-targets.md": {
+  "description": "This page covers adults with hypertension, including those with type 1 or type 2 diabetes, chronic kidney disease, and older adults, recommending blood pressure monitoring methods and specific clinic and home blood pressure targets.",
+  "terms": [
+   "hypertension monitoring",
+   "blood pressure targets",
+   "clinic blood pressure",
+   "home blood pressure monitoring (HBPM)",
+   "ambulatory blood pressure monitoring (ABPM)",
+   "postural hypotension",
+   "type 1 diabetes",
+   "type 2 diabetes",
+   "chronic kidney disease",
+   "older adults hypertension",
+   "white-coat hypertension",
+   "masked hypertension"
+  ]
+ },
+ "ng136/ng136_05_treatment-review-when-type-2-diabetes-is-diagnosed.md": {
+  "description": "Adults with type 2 diabetes on antihypertensive treatment should have their blood pressure and medications reviewed at diabetes diagnosis, adjusting treatment only if control is poor or complications arise.",
+  "terms": [
+   "type 2 diabetes",
+   "hypertension",
+   "antihypertensive drug treatment",
+   "blood pressure control",
+   "treatment review",
+   "microvascular complications",
+   "metabolic problems",
+   "medication adjustment"
+  ]
+ },
+ "ng136/ng136_06_step-1-treatment.md": {
+  "description": "Adults with hypertension starting step 1 treatment, including those with type 2 diabetes or of Black African/African\u2013Caribbean origin, are recommended specific antihypertensive drugs based on age, ethnicity, and comorbidities.",
+  "terms": [
+   "step 1 hypertension treatment",
+   "ACE inhibitor",
+   "angiotensin II receptor blocker",
+   "calcium-channel blocker",
+   "thiazide-like diuretic",
+   "type 2 diabetes hypertension",
+   "Black African African\u2013Caribbean hypertension",
+   "monotherapy",
+   "dual therapy evidence",
+   "beta-blockers exclusion",
+   "MHRA safety advice",
+   "heart failure hypertension treatment"
+  ]
+ },
+ "ng28/ng28_01_1-11-assessing-risk-before-starting-medicines.md": {
+  "description": "This page covers adults with type 2 diabetes and recommends assessing cardiovascular, renal status, future cardiovascular risk, and frailty before starting medicines.",
+  "terms": [
+   "type 2 diabetes",
+   "cardiovascular risk assessment",
+   "renal status assessment",
+   "frailty assessment",
+   "multimorbidity",
+   "medicine initiation",
+   "risk before treatment",
+   "clinical assessment"
+  ]
+ },
+ "ng28/ng28_02_assessing-cardiovascular-status.md": {
+  "description": "Adults with type 2 diabetes should have their cardiovascular status and risk assessed before starting medicines to determine suitable treatments, focusing on those with chronic heart failure or established atherosclerotic cardiovascular disease.",
+  "terms": [
+   "type 2 diabetes",
+   "cardiovascular status",
+   "cardiovascular risk assessment",
+   "chronic heart failure",
+   "atherosclerotic cardiovascular disease",
+   "treatment suitability",
+   "cardiovascular disease subgroup",
+   "risk stratification",
+   "clinical trials population",
+   "economic model subgroup"
+  ]
+ },
+ "ng28/ng28_03_assessing-frailty.md": {
+  "description": "This page covers adults with type 2 diabetes and frailty, recommending clinical judgement to assess frailty and cardiovascular risk before starting medicines to minimize adverse effects and optimize treatment.",
+  "terms": [
+   "frailty assessment",
+   "type 2 diabetes",
+   "polypharmacy",
+   "cardiovascular risk",
+   "renal comorbidities",
+   "adverse treatment effects",
+   "clinical judgement",
+   "initial management",
+   "subsequent management"
+  ]
+ },
+ "ng28/ng28_04_1-14-people-with-heart-failure-with-any-ejection-fraction-un.md": {
+  "description": "Adults with type 2 diabetes and heart failure should be offered modified-release metformin plus an SGLT-2 inhibitor, or SGLT-2 inhibitor monotherapy if metformin is contraindicated or not tolerated.",
+  "terms": [
+   "type 2 diabetes",
+   "heart failure",
+   "ejection fraction",
+   "modified-release metformin",
+   "SGLT-2 inhibitor",
+   "metformin contraindication",
+   "monotherapy",
+   "treatment options"
+  ]
+ },
+ "ng28/ng28_05_metformin-and-sglt-2-inhibitors.md": {
+  "description": "For adults with type 2 diabetes and heart failure, combining metformin with an SGLT-2 inhibitor is recommended as the most effective initial treatment to reduce HbA1c, weight, cardiovascular events, and renal failure risk.",
+  "terms": [
+   "type 2 diabetes",
+   "heart failure",
+   "metformin",
+   "SGLT-2 inhibitors",
+   "cardiovascular protection",
+   "renal protection",
+   "canagliflozin",
+   "dapagliflozin",
+   "cardiovascular events",
+   "hospitalisation for heart failure",
+   "end-stage renal failure",
+   "generic dapagliflozin"
+  ]
+ },
+ "ng28/ng28_06_modified-compared-to-standard-release-metformin.md": {
+  "description": "For adults with heart failure, the guideline recommends considering modified-release metformin first due to similar effectiveness and safety but fewer gastrointestinal side effects and better adherence compared to standard-release metformin.",
+  "terms": [
+   "heart failure",
+   "modified-release metformin",
+   "standard-release metformin",
+   "HbA1c",
+   "weight reduction",
+   "hypoglycaemia",
+   "gastrointestinal adverse events",
+   "medication adherence",
+   "swallowing difficulties",
+   "dementia",
+   "learning disabilities",
+   "NEWT guidelines"
+  ]
+ },
+ "ng28/ng28_07_medicines-for-people-who-cannot-take-metformin.md": {
+  "description": "For adults with type 2 diabetes and heart failure who cannot take metformin, the guideline recommends SGLT-2 inhibitor monotherapy to reduce cardiovascular events based on limited but supportive evidence.",
+  "terms": [
+   "heart failure",
+   "type 2 diabetes",
+   "metformin contraindication",
+   "SGLT-2 inhibitors",
+   "cardiovascular events",
+   "monotherapy",
+   "ejection fraction",
+   "cardiovascular benefit",
+   "initial management",
+   "subsequent management"
+  ]
+ },
+ "ng28/ng28_08_metformin.md": {
+  "description": "Adults with type 2 diabetes and heart failure are advised on metformin use, noting potential practice changes without significant cost impact and that modified-release metformin may be less expensive than standard-release.",
+  "terms": [
+   "type 2 diabetes",
+   "heart failure",
+   "metformin",
+   "ejection fraction",
+   "modified-release metformin",
+   "standard-release metformin",
+   "cost impact",
+   "resource impact"
+  ]
+ },
+ "ng28/ng28_09_sglt-2-inhibitors.md": {
+  "description": "Adults with chronic heart failure or high cardiovascular risk are recommended SGLT-2 inhibitors to reduce heart failure hospitalizations and cardiovascular events, despite current under-prescribing in the UK.",
+  "terms": [
+   "heart failure",
+   "chronic heart failure",
+   "SGLT-2 inhibitors",
+   "cardiovascular disease risk",
+   "atherosclerotic cardiovascular disease",
+   "heart failure hospitalization",
+   "under-prescribing",
+   "NICE 2022 recommendations",
+   "type 2 diabetes",
+   "medicine cost",
+   "real-world evidence"
+  ]
+ },
+ "ng28/ng28_10_number-of-appointments-related-to-these-medicines.md": {
+  "description": "For adults with heart failure, the guideline notes that initiating SGLT-2 inhibitors alongside metformin may increase short-term appointments but ultimately reduces long-term visits by improving cardiovascular and renal outcomes.",
+  "terms": [
+   "heart failure",
+   "ejection fraction",
+   "SGLT-2 inhibitors",
+   "metformin",
+   "appointment frequency",
+   "cardiovascular benefits",
+   "renal benefits",
+   "atherosclerotic cardiovascular disease",
+   "chronic kidney disease",
+   "medication optimization"
+  ]
+ },
+ "ng28/ng28_11_1-15-people-with-atherosclerotic-cardiovascular-disease.md": {
+  "description": "Adults with type 2 diabetes and atherosclerotic cardiovascular disease should be offered modified-release metformin, an SGLT-2 inhibitor, and subcutaneous semaglutide for cardiovascular, renal, and glycaemic benefits; alternatives if metformin is contraindicated.",
+  "terms": [
+   "type 2 diabetes",
+   "atherosclerotic cardiovascular disease",
+   "modified-release metformin",
+   "SGLT-2 inhibitor",
+   "subcutaneous semaglutide",
+   "Ozempic",
+   "cardiovascular benefits",
+   "renal benefits",
+   "glycaemic benefits",
+   "metformin contraindication",
+   "metformin intolerance"
+  ]
+ },
+ "ng28/ng28_12_metformin-and-sglt-2-inhibitors.md": {
+  "description": "For adults with type 2 diabetes and atherosclerotic cardiovascular disease, combining metformin with an SGLT-2 inhibitor is recommended as the most effective initial treatment to reduce HbA1c, weight, cardiovascular events, and renal failure risk.",
+  "terms": [
+   "type 2 diabetes",
+   "atherosclerotic cardiovascular disease",
+   "metformin",
+   "SGLT-2 inhibitors",
+   "cardiovascular events",
+   "cardiovascular mortality",
+   "myocardial infarction",
+   "non-fatal stroke",
+   "heart failure hospitalization",
+   "renal protection",
+   "end-stage renal failure",
+   "health inequalities"
+  ]
+ },
+ "ng28/ng28_13_modified-compared-to-standard-release-metformin.md": {
+  "description": "For adults with atherosclerotic cardiovascular disease, modified-release metformin is recommended first due to similar effectiveness and safety as standard-release, better gastrointestinal tolerability, adherence, and lower cost, with swallowing difficulties considered individually.",
+  "terms": [
+   "atherosclerotic cardiovascular disease",
+   "type 2 diabetes",
+   "modified-release metformin",
+   "standard-release metformin",
+   "HbA1c reduction",
+   "weight reduction",
+   "hypoglycaemia safety",
+   "gastrointestinal adverse events",
+   "medication adherence",
+   "swallowing difficulties",
+   "dementia",
+   "learning disabilities"
+  ]
+ },
+ "ng28/ng28_14_medicines-for-people-who-cannot-take-metformin.md": {
+  "description": "For adults with type 2 diabetes and atherosclerotic cardiovascular disease who cannot take metformin, SGLT-2 inhibitor monotherapy is recommended to reduce cardiovascular events despite limited direct evidence.",
+  "terms": [
+   "atherosclerotic cardiovascular disease",
+   "type 2 diabetes",
+   "metformin contraindication",
+   "SGLT-2 inhibitors",
+   "cardiovascular event reduction",
+   "monotherapy",
+   "limited evidence",
+   "cardiovascular benefits"
+  ]
+ },
+ "ng28/ng28_15_subcutaneous-semaglutide.md": {
+  "description": "Adults with type 2 diabetes and atherosclerotic cardiovascular disease are recommended subcutaneous semaglutide up to 1 mg weekly for reducing cardiovascular events, HbA1c, and weight, preferably combined with metformin and an SGLT-2 inhibitor.",
+  "terms": [
+   "atherosclerotic cardiovascular disease",
+   "type 2 diabetes",
+   "subcutaneous semaglutide",
+   "GLP-1 receptor agonists",
+   "Ozempic",
+   "cardiovascular risk reduction",
+   "HbA1c reduction",
+   "weight loss",
+   "combination therapy",
+   "metformin",
+   "SGLT-2 inhibitors",
+   "drug safety monitoring"
+  ]
+ },
+ "ng28/ng28_16_metformin.md": {
+  "description": "This page covers adults with atherosclerotic cardiovascular disease and discusses metformin use, cost considerations, and the under-prescription and potential increased use of SGLT-2 inhibitors to improve outcomes.",
+  "terms": [
+   "atherosclerotic cardiovascular disease",
+   "metformin",
+   "modified-release metformin",
+   "standard-release metformin",
+   "SGLT-2 inhibitors",
+   "under-prescription",
+   "cardiovascular risk",
+   "cost impact",
+   "real-world evidence",
+   "medicine costs"
+  ]
+ },
+ "ng28/ng28_17_subcutaneous-semaglutide.md": {
+  "description": "Recommends subcutaneous semaglutide as initial therapy for some adults with atherosclerotic cardiovascular disease and type 2 diabetes to promote weight loss and potentially improve long-term outcomes.",
+  "terms": [
+   "atherosclerotic cardiovascular disease",
+   "type 2 diabetes",
+   "subcutaneous semaglutide",
+   "GLP-1 receptor agonist",
+   "Ozempic",
+   "initial therapy",
+   "weight loss",
+   "DPP-4 inhibitors",
+   "early intervention",
+   "long-term prognosis",
+   "insulin reduction"
+  ]
+ },
+ "ng28/ng28_18_number-of-appointments-related-to-these-medicines.md": {
+  "description": "Adults with atherosclerotic cardiovascular disease may initially need more appointments to optimize SGLT-2 inhibitors and semaglutide, but these medicines reduce long-term appointments by improving cardiovascular and renal outcomes.",
+  "terms": [
+   "atherosclerotic cardiovascular disease",
+   "SGLT-2 inhibitors",
+   "metformin",
+   "subcutaneous semaglutide",
+   "appointment frequency",
+   "cardiovascular benefits",
+   "renal benefits",
+   "heart failure",
+   "chronic kidney disease",
+   "medication optimization"
+  ]
+ },
+ "ng28/ng28_19_1-18-people-with-chronic-kidney-disease.md": {
+  "description": "Recommends glucose-lowering treatments for adults with type 2 diabetes and chronic kidney disease based on eGFR levels, including metformin, SGLT-2 inhibitors, DPP-4 inhibitors, pioglitazone, and insulin options.",
+  "terms": [
+   "type 2 diabetes",
+   "chronic kidney disease",
+   "eGFR",
+   "metformin",
+   "SGLT-2 inhibitors",
+   "dapagliflozin",
+   "empagliflozin",
+   "DPP-4 inhibitors",
+   "pioglitazone",
+   "insulin",
+   "renal impairment",
+   "kidney disease management"
+  ]
+ },
+ "ng28/ng28_20_egfr-of-30-ml-min-1-73-m2-or-more.md": {
+  "description": "Adults with type 2 diabetes and chronic kidney disease (eGFR \u226530) benefit from metformin and SGLT-2 inhibitors for cardiovascular and renal protection, with SGLT-2 inhibitors prioritized for universal access despite limited glycaemic effect at lower eGFR.",
+  "terms": [
+   "chronic kidney disease",
+   "eGFR 30 ml/min/1.73 m2 or more",
+   "type 2 diabetes",
+   "metformin",
+   "SGLT-2 inhibitors",
+   "cardiovascular protection",
+   "renal protection",
+   "glycaemic benefits",
+   "health inequalities",
+   "semaglutide",
+   "GLP-1 receptor agonists",
+   "tirzepatide"
+  ]
+ },
+ "ng28/ng28_21_egfr-of-20-ml-min-1-73-m2-or-more-and-less-than-30-ml-min-1.md": {
+  "description": "Adults with type 2 diabetes and chronic kidney disease with eGFR 20-30 ml/min/1.73 m2 should be offered dapagliflozin or empagliflozin for cardiovascular and renal protection, with added DPP-4 inhibitors for glycaemic control.",
+  "terms": [
+   "chronic kidney disease",
+   "eGFR 20-30 ml/min/1.73 m2",
+   "type 2 diabetes",
+   "SGLT-2 inhibitors",
+   "dapagliflozin",
+   "empagliflozin",
+   "DPP-4 inhibitors",
+   "cardiovascular protection",
+   "renal protection",
+   "glycaemic control",
+   "metformin contraindication",
+   "health inequalities"
+  ]
+ },
+ "ng28/ng28_22_egfr-of-less-than-20-ml-min-1-73-m2.md": {
+  "description": "For adults with type 2 diabetes and chronic kidney disease with eGFR <20 ml/min/1.73 m\u00b2, DPP-4 inhibitors are preferred; if unsuitable, pioglitazone or insulin-based treatments are recommended, avoiding sulfonylureas and pioglitazone in heart failure.",
+  "terms": [
+   "chronic kidney disease",
+   "eGFR less than 20",
+   "type 2 diabetes",
+   "DPP-4 inhibitors",
+   "pioglitazone",
+   "insulin-based treatment",
+   "sulfonylurea hypoglycaemia risk",
+   "heart failure contraindication",
+   "renal impairment",
+   "HbA1c reduction"
+  ]
+ },
+ "ng28/ng28_23_metformin.md": {
+  "description": "This page covers the use of metformin in adults with type 2 diabetes and chronic kidney disease, noting potential practice changes without significant cost impact and price considerations of modified-release metformin.",
+  "terms": [
+   "metformin",
+   "chronic kidney disease",
+   "type 2 diabetes",
+   "modified-release metformin",
+   "standard-release metformin",
+   "cost impact",
+   "resource impact"
+  ]
+ },
+ "ng28/ng28_24_sglt-2-inhibitors.md": {
+  "description": "For adults with type 2 diabetes and chronic kidney disease, current practice regarding SGLT-2 inhibitors should remain unchanged.",
+  "terms": [
+   "type 2 diabetes",
+   "chronic kidney disease",
+   "SGLT-2 inhibitors",
+   "renal impairment",
+   "diabetes management",
+   "kidney disease treatment",
+   "SGLT2i",
+   "no change in practice"
+  ]
+ },
+ "ng28/ng28_25_dpp-4-inhibitors-pioglitazone-and-insulin.md": {
+  "description": "This page covers adults with type 2 diabetes and chronic kidney disease, stating that recommendations on DPP-4 inhibitors, pioglitazone, and insulin remain unchanged from current practice.",
+  "terms": [
+   "chronic kidney disease",
+   "type 2 diabetes",
+   "DPP-4 inhibitors",
+   "pioglitazone",
+   "insulin",
+   "treatment recommendations",
+   "current practice"
+  ]
+ },
+ "ng28/ng28_26_1-30-people-with-chronic-kidney-disease.md": {
+  "description": "For adults with type 2 diabetes and chronic kidney disease needing additional glycaemic control, recommends considering DPP-4 inhibitors first, then pioglitazone, sulfonylureas (if eGFR \u226530), or insulin if needed, weighing benefits and risks.",
+  "terms": [
+   "type 2 diabetes",
+   "chronic kidney disease",
+   "renal impairment",
+   "DPP-4 inhibitors",
+   "pioglitazone",
+   "sulfonylureas",
+   "insulin therapy",
+   "eGFR threshold",
+   "hypoglycaemia risk",
+   "heart failure risk",
+   "weight gain",
+   "treatment individualisation"
+  ]
+ },
+ "ng28/ng28_27_1-44-diagnosing-and-managing-hypertension.md": {
+  "description": "This page covers diagnosing and managing hypertension in adults with type 2 diabetes, directing to the separate NICE hypertension guideline for specific recommendations.",
+  "terms": [
+   "hypertension",
+   "high blood pressure",
+   "type 2 diabetes",
+   "diagnosis",
+   "management",
+   "treatment",
+   "monitoring",
+   "NICE hypertension guideline",
+   "adults",
+   "clinical recommendations"
+  ]
+ }
+}

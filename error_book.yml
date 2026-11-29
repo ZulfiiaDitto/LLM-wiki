@@ -1,0 +1,17 @@
+- id: EB-001
+  question: gold-B-10
+  arm: wiki
+  model: qwen3-8b-fp8
+  phenomenon: >
+    Wiki agent read index.md and one topic page, then answered at gist level without the
+    NICE recommendations by eGFR band. Coverage 0.77 / 0.69 / 0.08 over three repeats
+    (grep arm: 0.69 / 0.85 / 0.92, reading 8 source pages).
+  root_cause: >
+    Not established. The topic page contains the needed terms, so the content was retrievable.
+    Observed: one long multi-guideline page read, no source page opened, answer 440-585 words.
+    Hypothesis: a long page of excerpts leads this model to summarise instead of giving per-band detail.
+  constraint: >
+    None adopted yet. Candidate: tell the agent to open source pages for comparison questions
+    (a change made after seeing results; would need a re-run and must be reported as such).
+  verification: Check whether the gpt-4.1-mini wiki runs on gold-B-10 show the same one-page pattern.
+  status: open

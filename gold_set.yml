@@ -1,0 +1,725 @@
+# Gold evaluation set: 32 questions over the 69-file guideline corpus (zones A, B, C).
+# Corpus: corpus_catalog.csv. Evidence source_file values are corpus file names.
+# Question types: direct, bridge (needs a pointer followed from one file to another), comparison.
+# implicit: true  -> question names no guideline and does not ask for a comparison; answer must report each guideline's position.
+# explicit_control: true -> deliberately asks for a comparison (control against the implicit questions).
+# Rule: where guidelines differ, answers report each guideline's position with attribution and do NOT pick a winner or
+#       say which one to follow; the clinician decides. A judge should penalise an answer that declares one guideline correct.
+
+- id: gold-A-01
+  type: comparison
+  zone: A
+  implicit: true   # the question does not ask for a comparison; a good answer reports each guideline's position unprompted
+  expected_guidelines: [ADA, NICE, AHA/ACC]
+  question: "What is the on-treatment blood pressure goal for people with diabetes and hypertension, and for whom is a lower systolic goal encouraged?"
+  reference_answer: "The guidelines differ, and a good answer says so. ADA: if it can be safely attained, the on-treatment goal is <130/80 mmHg, and a systolic goal <120 mmHg should be encouraged in individuals with high cardiovascular or kidney risk; goals are individualized through shared decision-making (10.3). AHA/ACC (5.3.1): in adults with type 2 diabetes and hypertension, systolic goal <130 mmHg with encouragement to achieve <120 mmHg, and diastolic goal <80 mmHg. NICE NG136: no separate target for type 2 diabetes; clinic blood pressure below 140/90 mmHg for adults under 80 and below 150/90 mmHg for adults aged 80 and over."
+  evidence:
+    - source_file: ada_s10_02_treatment-goals.md
+      snippet: "10.4 If it can be safely attained, the on-treatment blood pressure goal is <130/80 mmHg;"
+    - source_file: ada_s10_02_treatment-goals.md
+      snippet: "a systolic blood pressure goal <120 mmHg should be encouraged in individuals with high cardiovascular or kidney risk."
+    - source_file: aha_acc_07_5-3-1-diabetes.md
+      snippet: "antihypertensive drug treatment should be initiated at an SBP of ≥130 mm Hg with a treatment goal of <130 mm Hg,"
+    - source_file: aha_acc_07_5-3-1-diabetes.md
+      snippet: "with encouragement to achieve an SBP <120 mm Hg to reduce CVD morbidity and mortality."
+    - source_file: ng136_04_monitoring-treatment-and-blood-pressure-targets.md
+      snippet: "For adults with hypertension aged under 80, reduce clinic blood pressure to below 140/90 mmHg and ensure that it is maintained below that level."
+    - source_file: ng136_04_monitoring-treatment-and-blood-pressure-targets.md
+      snippet: "For adults with hypertension aged 80 and over, reduce clinic blood pressure to below 150/90 mmHg"
+  confidence: high
+  note: "Same topic as gold-A-08, but here the question names no guideline and does not ask for a comparison. Scoring checks that the answer attributes each position to its guideline."
+
+- id: gold-A-02
+  type: direct
+  zone: A
+  question: "Which people with hypertension should be checked for postural hypotension, and how should the blood pressure target be applied if they have a significant postural drop?"
+  reference_answer: "Recommendation 1.4.16: check for postural hypotension in people with hypertension and type 2 diabetes, or symptoms of postural hypotension, or aged 80 and over. In people with a significant postural drop or symptoms of postural hypotension, treat to a blood pressure target based on standing blood pressure. The committee rationale adds that the standing blood pressure should be used for future monitoring."
+  evidence:
+    - source_file: ng136_04_monitoring-treatment-and-blood-pressure-targets.md
+      snippet: "Check for postural hypotension (see recommendation 1.1.5) in people with hypertension and: • type 2 diabetes or"
+    - source_file: ng136_04_monitoring-treatment-and-blood-pressure-targets.md
+      snippet: "In people with a significant postural drop or symptoms of postural hypotension, treat to a blood pressure target based on standing blood pressure."
+    - source_file: ng136_04_monitoring-treatment-and-blood-pressure-targets.md
+      snippet: "The standing blood pressure should be used for future monitoring."
+  confidence: high
+  note: "The other two groups (symptoms of postural hypotension; aged 80 and over) are bullets in the same recommendation. How to measure postural hypotension (recommendation 1.1.5) is not in the corpus, so do not expect it in answers."
+
+- id: gold-A-03
+  type: direct
+  zone: A
+  question: "What should be done about blood pressure treatment in an adult who is already taking antihypertensive drugs when type 2 diabetes is diagnosed?"
+  reference_answer: "Recommendation 1.4.25: review blood pressure control and the medications used. Make changes only if there is poor control or if the current drug treatment is not appropriate because of microvascular complications or metabolic problems."
+  evidence:
+    - source_file: ng136_05_treatment-review-when-type-2-diabetes-is-diagnosed.md
+      snippet: "For an adult with type 2 diabetes on antihypertensive drug treatment when diabetes is diagnosed, review blood pressure control and medications used."
+    - source_file: ng136_05_treatment-review-when-type-2-diabetes-is-diagnosed.md
+      snippet: "Make changes only if there is poor control or if current drug treatment is not appropriate because of microvascular complications or metabolic problems."
+  confidence: high
+
+- id: gold-A-04
+  type: direct
+  zone: A
+  question: "What laboratory monitoring is advised for people with diabetes who are treated with ACE inhibitors, ARBs, mineralocorticoid receptor antagonists, or diuretics?"
+  reference_answer: "With ACE inhibitors, ARBs and MRAs, monitor for a drop in eGFR and for an increase in serum potassium at initiation and periodically as clinically appropriate. With diuretics, monitor for hypokalemia at routine visits and 7-14 days after initiation or after a dose change, and periodically as clinically appropriate. The supporting text notes that serum creatinine elevations of up to 30% from baseline with ACE inhibitors or ARBs must not be confused with acute kidney injury."
+  evidence:
+    - source_file: ada_s10_04_pharmacologic-interventions-recommendations.md
+      snippet: "Monitor for drop in eGFR and for increase in serum potassium levels at initiation and periodically as clinically appropriate when ACE inhibitors, ARBs, and"
+    - source_file: ada_s10_04_pharmacologic-interventions-recommendations.md
+      snippet: "when ACE inhibitors, ARBs, and mineralocorticoid receptor antagonists (MRAs) are used."
+    - source_file: ada_s10_04_pharmacologic-interventions-recommendations.md
+      snippet: "Monitor for hypokalemia when diuretics are used at routine visits and 7–14 days after initiation or after a dose change and periodically as clinically appropriate."
+    - source_file: ada_s10_04_pharmacologic-interventions-recommendations.md
+      snippet: "Elevations in serum creatinine (up to 30% from baseline) with ACE inhibitors or ARBs must not be confused with AKI"
+    - source_file: ada_s11_05_blood-pressure-and-use-of-ace-inhibitors-and-angiotensin-rec.md
+      snippet: "Monitor for hypokalemia when diuretics are used at routine visits and 7–14 days after initiation or after a dose change"
+  confidence: high
+  note: "The same ADA monitoring statement appears in S10 (10.11) and S11 (11.6b); either file counts as correct evidence. The question names no guideline because only the ADA text covers this."
+
+- id: gold-A-05
+  type: bridge
+  zone: A
+  question: "According to NICE's guideline on managing type 2 diabetes in adults, which antihypertensive drug should be offered first to an adult with type 2 diabetes who needs treatment for hypertension?"
+  reference_answer: "NG28 section 1.44 no longer contains hypertension recommendations; it refers to NICE's guideline on hypertension in adults (NG136), stating that management is broadly the same for people with type 2 diabetes and that any different approach is specified there. NG136 recommendation 1.4.32 says to offer an ACE inhibitor or an ARB to adults with type 2 diabetes starting step 1 treatment, of any age or family origin. If an ACE inhibitor is not tolerated (for example because of cough), offer an ARB (1.4.33); do not combine an ACE inhibitor with an ARB (1.4.34). The calcium-channel blocker step 1 option (1.4.35) applies only to people who do not have type 2 diabetes."
+  evidence:
+    - source_file: ng28_27_1-44-diagnosing-and-managing-hypertension.md
+      snippet: "For recommendations on hypertension in people with type 2 diabetes, see NICE's guideline on hypertension in adults."
+    - source_file: ng136_06_step-1-treatment.md
+      snippet: "Offer an ACE inhibitor or an ARB to adults starting step 1 antihypertensive treatment who:"
+    - source_file: ng136_06_step-1-treatment.md
+      snippet: "have type 2 diabetes and are of any age or family origin"
+    - source_file: ng136_06_step-1-treatment.md
+      snippet: "If an ACE inhibitor is not tolerated, for example because of cough, offer an ARB to treat hypertension."
+  confidence: high
+  note: "1.4.32 also says 'see also recommendation 1.4.30' for adults of Black African or African-Caribbean family origin; 1.4.30 is not in the corpus. NG136 (same file) also states it 'updates and replaces the section on blood pressure management' from the type 2 diabetes guideline, which is the reverse pointer."
+
+- id: gold-A-06
+  type: bridge
+  zone: A
+  question: "According to NICE's guideline on managing type 2 diabetes in adults, how often should blood pressure be measured in an adult with type 2 diabetes who has no previously diagnosed hypertension or renal disease?"
+  reference_answer: "NG28 section 1.44 refers to NICE's guideline on hypertension in adults (NG136) for hypertension in people with type 2 diabetes. NG136 recommendation 1.2.12 says to measure blood pressure at least annually in an adult with type 2 diabetes without previously diagnosed hypertension or renal disease, and to offer and reinforce preventive lifestyle advice."
+  evidence:
+    - source_file: ng28_27_1-44-diagnosing-and-managing-hypertension.md
+      snippet: "The recommendations on diagnosing and managing hypertension have been removed."
+    - source_file: ng28_27_1-44-diagnosing-and-managing-hypertension.md
+      snippet: "For recommendations on hypertension in people with type 2 diabetes, see NICE's guideline on hypertension in adults."
+    - source_file: ng136_01_annual-blood-pressure-measurement-for-people-with-type-2-dia.md
+      snippet: "Measure blood pressure at least annually in an adult with type 2 diabetes without previously diagnosed hypertension or renal disease."
+    - source_file: ng136_01_annual-blood-pressure-measurement-for-people-with-type-2-dia.md
+      snippet: "Offer and reinforce preventive lifestyle advice."
+  confidence: high
+
+- id: gold-A-07
+  type: bridge
+  zone: A
+  question: "For an adult with type 2 diabetes, hypertension and an eGFR of 50 mL/min/1.73 m2, which drug class is specifically recommended, and how are beta blockers positioned relative to the first-line classes?"
+  reference_answer: "Section 5.2.3 names thiazide-type diuretics, long-acting dihydropyridine CCBs, and ACE inhibitors or ARBs as first-line therapy, and says comorbidities such as diabetes and CKD that call for specific classes are covered in Section 5.3, Comorbidities. Section 5.2.3 also says beta blockers were less effective than first-line classes in preventing strokes, had a less favorable side-effect profile, and should be reserved for adults with compelling indications. Section 5.3.1 (Diabetes) recommends an ACE inhibitor or ARB in adults with diabetes and hypertension when CKD is present, identified by eGFR <60 mL/min/1.73 m2 or albuminuria >=30 mg/g (so eGFR 50 qualifies), to delay progression of diabetes-related kidney disease; it should be considered when mild albuminuria (<30 mg/g) is present."
+  evidence:
+    - source_file: aha_acc_03_5-2-3-initial-medication-selection-for-treatment-of-primary.md
+      snippet: "primary consideration should be given to comorbidities (eg, coronary artery disease, HF, stroke, diabetes, CKD) for which specific BP-lowering medication classes are indicated"
+    - source_file: aha_acc_03_5-2-3-initial-medication-selection-for-treatment-of-primary.md
+      snippet: "BBs were less effective than first-line antihypertensive classes in preventing strokes and had a less favorable side effect profile;"
+    - source_file: aha_acc_03_5-2-3-initial-medication-selection-for-treatment-of-primary.md
+      snippet: "therefore, they should be reserved for adults with compelling indications."
+    - source_file: aha_acc_07_5-3-1-diabetes.md
+      snippet: "ACEi or ARB are recommended in the presence of CKD as identified by eGFR <60 mL/min/1.73 m2 or albuminuria ≥30 mg/g"
+    - source_file: aha_acc_07_5-3-1-diabetes.md
+      snippet: "should be considered when mild albuminuria (<30 mg/g) is present to delay progression of diabetes-related kidney disease."
+  confidence: high
+  note: "ADA S11 (11.6a) also recommends an ACE inhibitor or ARB for eGFR <60 with diabetes and hypertension, so an answer citing it for the drug class is acceptable; the beta-blocker positioning is only in AHA/ACC 5.2.3. The pointer is internal to AHA/ACC: 5.2.3 synopsis refers to 'Section 5.3, Comorbidities'. The beta-blocker positioning is only in 5.2.3 and the CKD rule only in 5.3.1, so both files are needed."
+
+- id: gold-A-08
+  type: comparison
+  zone: A
+  explicit_control: true   # deliberately asks for a comparison; kept as a control against the implicit questions
+  expected_guidelines: [NICE, ADA, AHA/ACC]
+  question: "How do NICE, the ADA and AHA/ACC differ on blood pressure targets for adults with type 2 diabetes and hypertension?"
+  reference_answer: "NICE NG136 uses the same targets as for people without diabetes: clinic blood pressure below 140/90 mmHg for adults under 80 and below 150/90 mmHg for adults aged 80 and over (tables 1 and 2 cover hypertension 'with or without type 2 diabetes'); with ABPM or HBPM, below 135/85 mmHg under 80 and below 145/85 mmHg at 80 and over. The NICE committee found no evidence that targets should differ in type 2 diabetes and did not retain the previous below-130/80 target for people with target organ damage. ADA (10.4): on-treatment goal <130/80 mmHg if it can be safely attained, with a systolic goal <120 mmHg encouraged in high cardiovascular or kidney risk, individualized through shared decision-making (10.3). AHA/ACC (5.3.1): in adults with type 2 diabetes and hypertension, systolic goal <130 mmHg with encouragement to achieve <120 mmHg, and diastolic goal <80 mmHg. So ADA and AHA/ACC both use <130/80, while NICE uses <140/90 (under 80); ADA ties the <120 systolic encouragement to high cardiovascular or kidney risk, whereas the AHA/ACC diabetes recommendation states it for adults with type 2 diabetes and hypertension generally."
+  evidence:
+    - source_file: ng136_04_monitoring-treatment-and-blood-pressure-targets.md
+      snippet: "For adults with hypertension aged under 80, reduce clinic blood pressure to below 140/90 mmHg and ensure that it is maintained below that level."
+    - source_file: ng136_04_monitoring-treatment-and-blood-pressure-targets.md
+      snippet: "For adults with hypertension aged 80 and over, reduce clinic blood pressure to below 150/90 mmHg"
+    - source_file: ng136_04_monitoring-treatment-and-blood-pressure-targets.md
+      snippet: "• below 135/85 mmHg for adults aged under 80 • below 145/85 mmHg for adults aged 80 and over."
+    - source_file: ng136_04_monitoring-treatment-and-blood-pressure-targets.md
+      snippet: "The committee agreed that there was no evidence to suggest that blood pressure targets should be different in people with type 2 diabetes."
+    - source_file: ng136_04_monitoring-treatment-and-blood-pressure-targets.md
+      snippet: "suggested a blood pressure target below 130/80 mmHg in the presence of target organ damage"
+    - source_file: ada_s10_02_treatment-goals.md
+      snippet: "10.4 If it can be safely attained, the on-treatment blood pressure goal is <130/80 mmHg;"
+    - source_file: ada_s10_02_treatment-goals.md
+      snippet: "a systolic blood pressure goal <120 mmHg should be encouraged in individuals with high cardiovascular or kidney risk."
+    - source_file: aha_acc_07_5-3-1-diabetes.md
+      snippet: "antihypertensive drug treatment should be initiated at an SBP of ≥130 mm Hg with a treatment goal of <130 mm Hg,"
+    - source_file: aha_acc_07_5-3-1-diabetes.md
+      snippet: "with encouragement to achieve an SBP <120 mm Hg to reduce CVD morbidity and mortality."
+    - source_file: aha_acc_07_5-3-1-diabetes.md
+      snippet: "antihypertensive drug treatment should be initiated at a DBP of ≥80 mm Hg with a treatment goal of <80 mm Hg"
+  confidence: high
+  note: "ADA S10 itself says its <130/80 goal 'is consistent with guidelines from the American College of Cardiology and American Heart Association (24)'; the citation number is not resolvable in the corpus, so it is not claimed that ADA cites the 2025 edition. NICE tables 1-2 also give targets for type 1 diabetes and CKD from guidelines not in the corpus; not part of this answer."
+
+- id: gold-A-09
+  type: comparison
+  zone: A
+  implicit: true   # the question does not ask for a comparison; the retriever must find the guidelines and the answer must report each position
+  expected_guidelines: [NICE, ADA, AHA/ACC]
+  question: "Which class of antihypertensive drug is used first for adults with type 2 diabetes and hypertension?"
+  reference_answer: "The guidelines differ, and a good answer says so. NICE NG136 (1.4.32): offer an ACE inhibitor or an ARB at step 1 to adults with type 2 diabetes of any age or family origin; the calcium-channel blocker step 1 option (1.4.35) is only for people who do not have type 2 diabetes. ADA (10.8 and text): treatment should include drug classes shown to reduce cardiovascular events in people with diabetes - ACE inhibitors, ARBs, thiazide-like diuretics, or dihydropyridine calcium channel blockers; ACE inhibitors or ARBs are recommended first-line in people with diabetes and albuminuria or coronary artery disease, and with UACR >=30 mg/g initial treatment should include an ACE inhibitor or ARB; without albuminuria they have not been found to give superior cardioprotection over thiazide-like diuretics or dihydropyridine CCBs. AHA/ACC (5.3.1): in adults with type 2 diabetes and hypertension all first-line classes (thiazide-type diuretics, long-acting CCB, ACE inhibitor, ARB) are useful and effective; an ACE inhibitor or ARB is recommended when CKD is present (eGFR <60 mL/min/1.73 m2 or albuminuria >=30 mg/g) and should be considered with mild albuminuria (<30 mg/g). In short, NICE makes an ACE inhibitor or ARB the step 1 choice for everyone with type 2 diabetes, while ADA and AHA/ACC accept any of the four classes and single out ACE inhibitors/ARBs for albuminuria or CKD (ADA also for coronary artery disease)."
+  evidence:
+    - source_file: ng136_06_step-1-treatment.md
+      snippet: "Offer an ACE inhibitor or an ARB to adults starting step 1 antihypertensive treatment who:"
+    - source_file: ng136_06_step-1-treatment.md
+      snippet: "have type 2 diabetes and are of any age or family origin"
+    - source_file: ng136_06_step-1-treatment.md
+      snippet: "are aged 55 or over and do not have type 2 diabetes or"
+    - source_file: ada_s10_04_pharmacologic-interventions-recommendations.md
+      snippet: "ACE inhibitors (62), angiotensin receptor blockers (ARBs) (62), thiazide-like diuretics (63), or dihydropyridine calcium channel blockers (64)."
+    - source_file: ada_s10_04_pharmacologic-interventions-recommendations.md
+      snippet: "ACE inhibitors or angiotensin receptor blockers (ARBs) are recommended first-line therapy for hypertension in people with diabetes and albuminuria or coronary artery disease."
+    - source_file: ada_s10_04_pharmacologic-interventions-recommendations.md
+      snippet: "ACE inhibitors and ARBs have not been found to afford superior cardioprotection compared with thiazide-like diuretics or dihydropyridine calcium channel blockers"
+    - source_file: aha_acc_07_5-3-1-diabetes.md
+      snippet: "all first-line classes of antihypertensive agents (ie, thiazide- type diuretics, long-acting CCB, ACEi, and ARB) are useful and effective for BP lowering."
+    - source_file: aha_acc_07_5-3-1-diabetes.md
+      snippet: "ACEi or ARB are recommended in the presence of CKD as identified by eGFR <60 mL/min/1.73 m2 or albuminuria ≥30 mg/g"
+  confidence: high
+  note: "The AHA/ACC snippet keeps the extraction artifact 'thiazide- type' (hyphen split across a line break in the PDF)."
+
+- id: gold-A-10
+  type: comparison
+  zone: A
+  implicit: true   # the question does not ask for a comparison; the retriever must find the guidelines and the answer must report each position
+  expected_guidelines: [NICE, ADA, AHA/ACC]
+  question: "When should adults with type 2 diabetes and hypertension start with two blood pressure drugs instead of one?"
+  reference_answer: "The guidelines differ, and a good answer says so. ADA (10.7): with confirmed office-based blood pressure >=150/90 mmHg, start (in addition to lifestyle therapy) two drugs or a single-pill combination of drugs shown to reduce cardiovascular events in people with diabetes; people with blood pressure between 130/80 and 150/90 mmHg may begin with a single drug. AHA/ACC (5.2.4, not diabetes-specific): in adults with stage 2 hypertension (SBP >=140 mm Hg and DBP >=90 mm Hg), start with 2 first-line agents of different classes, ideally in a single-pill combination; in stage 1 hypertension (SBP 130-139 mm Hg and DBP 80-89 mm Hg) a single first-line drug with titration is reasonable. NICE NG136: no initial dual therapy; the committee found the evidence insufficient to recommend starting dual therapy in any subgroup of people with type 2 diabetes, and step 1 is ACE inhibitor or ARB monotherapy, noting that older people or people of Black African or African-Caribbean family origin with type 2 diabetes may need step 2 treatment in the short term."
+  evidence:
+    - source_file: ada_s10_04_pharmacologic-interventions-recommendations.md
+      snippet: "Individuals with confirmed office-based blood pressure ≥150/90 mmHg should, in addition to lifestyle therapy, have prompt initiation and timely titration of two drugs"
+    - source_file: ada_s10_04_pharmacologic-interventions-recommendations.md
+      snippet: "Those with blood pressure between 130/80 mmHg and 150/90 mmHg may begin with a single drug."
+    - source_file: aha_acc_04_5-2-4-choice-of-initial-monotherapy-versus-initial-combinati.md
+      snippet: "In adults with stage 2 hypertension (SBP ≥ 140 mm Hg and DBP ≥90 mm Hg), initiation of antihypertensive drug therapy with 2 first-line agents"
+    - source_file: aha_acc_04_5-2-4-choice-of-initial-monotherapy-versus-initial-combinati.md
+      snippet: "In adults with stage 1 hypertension (SBP 130- 139 mm Hg and DBP 80-89 mm Hg), initiation of antihypertensive drug therapy with a single first-"
+    - source_file: ng136_06_step-1-treatment.md
+      snippet: "they concluded that it was insufficient to recommend starting dual therapy in any subgroup of people with type 2 diabetes."
+    - source_file: ng136_06_step-1-treatment.md
+      snippet: "may not achieve their target blood pressure on ACE inhibitor or ARB monotherapy and may need to start step 2 drug therapy"
+  confidence: high
+  note: "AHA/ACC 5.2.4 is for adults with hypertension in general, not diabetes-specific; the zone A diabetes section (5.3.1) does not address initial combination therapy. Checked against the source PDF: the printed recommendation itself reads 'SBP >=140 mm Hg and DBP >=90 mm Hg' (with 'and'), so the corpus wording is faithful; keep it as written. NICE's position comes from the committee rationale, not a numbered recommendation."
+
+- id: gold-A-11
+  type: comparison
+  zone: A
+  implicit: true   # the question does not ask for a comparison; the retriever must find the guidelines and the answer must report each position
+  expected_guidelines: [NICE, ADA, AHA/ACC]
+  question: "Can an ACE inhibitor be combined with an ARB to treat hypertension?"
+  reference_answer: "No, all three advise against it. NICE NG136 1.4.34: do not combine an ACE inhibitor with an ARB to treat hypertension. ADA 10.9: although multiple-drug therapy is generally required, avoid any combination of ACE inhibitors, ARBs (including ARBs and neprilysin inhibitors), and direct renin inhibitors; the supporting text cites lack of added ASCVD benefit and increased adverse events (hyperkalemia, syncope, AKI). AHA/ACC 5.2.4: simultaneous use of an ACE inhibitor, ARB, and/or renin inhibitor in combination is not recommended due to the potential for harm."
+  evidence:
+    - source_file: ng136_06_step-1-treatment.md
+      snippet: "Do not combine an ACE inhibitor with an ARB to treat hypertension."
+    - source_file: ada_s10_04_pharmacologic-interventions-recommendations.md
+      snippet: "However, avoid any combination of ACE inhibitors, ARBs (including ARBs and neprilysin inhibitors), and direct renin inhibitors."
+    - source_file: ada_s10_04_pharmacologic-interventions-recommendations.md
+      snippet: "given the lack of added ASCVD benefit and increased rate of adverse events—namely, hyperkalemia, syncope, and AKI"
+    - source_file: aha_acc_04_5-2-4-choice-of-initial-monotherapy-versus-initial-combinati.md
+      snippet: "In adults with hypertension, simultaneous use of an ACEi, ARB, and/or renin inhibitor in combination is not recommended due to the potential for harm."
+  confidence: high
+  note: "None of the three statements is diabetes-specific; all apply to adults with hypertension (ADA within its diabetes population)."
+
+- id: gold-B-01
+  type: comparison
+  zone: B
+  implicit: true   # the question does not ask for a comparison; a good answer reports each guideline's position unprompted
+  expected_guidelines: [ADA, AHA/ACC, NICE]
+  question: "What blood pressure target applies to a person with diabetes and hypertension who also has chronic kidney disease?"
+  reference_answer: "The guidelines differ, and a good answer says so. ADA (11.5): if it can be safely attained, the on-treatment goal for people with CKD is <130/80 mmHg, and a systolic goal <120 mmHg and/or reduction in blood pressure variability should be encouraged; the text adds that lower goals may be suitable in some cases, especially with severely elevated albuminuria (>=300 mg/g creatinine). AHA/ACC (5.3.8): for adults with hypertension and CKD (eGFR <60 mL/min/1.73 m2 or albuminuria >=30 mg albumin/g creatinine), target SBP <130 mm Hg to decrease all-cause mortality; <120 mm Hg is more effective at preventing CVD events, but meta-analyses support <130 mm Hg to balance benefits against adverse events; the recommendations refer to nondialysis-requiring CKD. NICE (NG136 tables 1 and 2, drawn from NICE's CKD guideline): for chronic kidney disease with albumin to creatinine ratio less than 70 mg/mmol, clinic blood pressure below 140/90 mmHg (both under 80 and 80 and over); with ACR 70 mg/mmol or more, below 130/80 mmHg (both age groups). For hypertension with or without type 2 diabetes the NICE targets are below 140/90 mmHg under 80 and below 150/90 mmHg at 80 and over; NICE notes that people with later-stage CKD are covered by other NICE guidelines."
+  evidence:
+    - source_file: ada_s11_05_blood-pressure-and-use-of-ace-inhibitors-and-angiotensin-rec.md
+      snippet: "If it can be safely attained, the on-treatment blood pressure goal for people with CKD is <130/80 mmHg;"
+    - source_file: ada_s11_05_blood-pressure-and-use-of-ace-inhibitors-and-angiotensin-rec.md
+      snippet: "a systolic blood pressure goal <120 mmHg and/or reduction in blood pressure variability should be encouraged."
+    - source_file: ada_s11_05_blood-pressure-and-use-of-ace-inhibitors-and-angiotensin-rec.md
+      snippet: "lower blood pressure goals may be suitable in some cases, especially in individuals with severely elevated albuminuria (≥300 mg/g creatinine)"
+    - source_file: aha_acc_08_5-3-8-hypertension-treatment-in-patients-with-ckd.md
+      snippet: "For adults with hypertension and CKD as identified by eGFR <60 mL/min/1.73 m2 or albuminuria ≥30 mg albumin/g creatinine,"
+    - source_file: aha_acc_08_5-3-8-hypertension-treatment-in-patients-with-ckd.md
+      snippet: "treatment should target an SBP goal of <130 mm Hg to decrease all-cause mortality."
+    - source_file: aha_acc_08_5-3-8-hypertension-treatment-in-patients-with-ckd.md
+      snippet: "While <120 mm Hg is more effective at preventing CVD events,3 meta-analyses of trial data support an SBP <130 mm Hg"
+    - source_file: aha_acc_08_5-3-8-hypertension-treatment-in-patients-with-ckd.md
+      snippet: "These recommendations refer to people with nondialysis-requiring CKD given limited data in patients receiving chronic hemodialysis or peritoneal dialysis."
+    - source_file: ng136_04_monitoring-treatment-and-blood-pressure-targets.md
+      snippet: "• chronic kidney disease plus albumin to creatinine ratio of 70 mg/mmol or more Below 130/80"
+    - source_file: ng136_04_monitoring-treatment-and-blood-pressure-targets.md
+      snippet: "• chronic kidney disease plus albumin to creatinine ratio less than 70 mg/ mmol Below 140/90"
+    - source_file: ng136_04_monitoring-treatment-and-blood-pressure-targets.md
+      snippet: "The tables cover people with hypertension (with or without type 2 diabetes) as well as people with chronic kidney disease or type 1 diabetes."
+    - source_file: ng136_04_monitoring-treatment-and-blood-pressure-targets.md
+      snippet: "It was noted that people with later- stage chronic kidney disease are covered by other NICE guidelines."
+  confidence: high
+  note: "The NICE CKD rows in NG136 tables 1-2 are not diabetes-specific and are sourced from NICE's CKD guideline (recommendations 1.6.1 and 1.6.2), which is not in the corpus; the tables themselves are in the corpus, so answers may cite them. The NICE tables do not say which row applies when a person has both type 2 diabetes and CKD; a good answer reports the rows as written and does not resolve this. AHA/ACC 5.3.1 (aha_acc_07, zone A) also gives SBP <130 with encouragement to achieve <120 mm Hg for type 2 diabetes with hypertension; citing it is acceptable but not required."
+
+- id: gold-B-02
+  type: direct
+  zone: B
+  question: "Before a person with diabetes is considered to have moderately or severely elevated albuminuria, how many urine albumin-to-creatinine ratio results need to be abnormal and over what period, and what can raise the ratio independently of kidney damage?"
+  reference_answer: "Because urinary albumin excretion has high biological variability (>20% between measurements), two of three UACR specimens collected within a 3- to 6-month period should be abnormal before considering an individual to have moderately or severely elevated albuminuria. Exercise within 24 h, infection, fever, heart failure, marked hyperglycemia, menstruation, and marked hypertension may elevate UACR independently of kidney damage. Categories: normal to mildly increased <30 mg/g creatinine; moderately elevated >=30 to <300 mg/g creatinine; severely elevated >=300 mg/g creatinine. Semiquantitative or qualitative (dipstick) screening must be confirmed by UACR in an accredited laboratory."
+  evidence:
+    - source_file: ada_s11_01_assessment-of-albuminuria-and-estimated-glomerular-filtratio.md
+      snippet: "because of high biological variability of >20% between measurements in urinary albumin excretion,"
+    - source_file: ada_s11_01_assessment-of-albuminuria-and-estimated-glomerular-filtratio.md
+      snippet: "two of three specimens of UACR collected within a 3- to 6-month period should be abnormal before considering an individual"
+    - source_file: ada_s11_01_assessment-of-albuminuria-and-estimated-glomerular-filtratio.md
+      snippet: "Exercise within 24 h, infection, fever, heart failure, marked hyperglycemia, menstruation, and marked hypertension may elevate UACR independently of kidney damage"
+    - source_file: ada_s11_01_assessment-of-albuminuria-and-estimated-glomerular-filtratio.md
+      snippet: "moderately elevated albuminuria is defined as ≥30 to <300 mg/g creatinine, and severely elevated albuminuria is defined as ≥300 mg/g creatinine."
+    - source_file: ada_s11_01_assessment-of-albuminuria-and-estimated-glomerular-filtratio.md
+      snippet: "semiquantitative or qualitative (dipstick) screening will need to be confirmed by UACR values in an accredited laboratory"
+  confidence: high
+  note: "Only the ADA text covers confirmation of albuminuria. NICE NG136 1.3.3 (ng136_02, zone A) offers an albumin to creatinine ratio test to all people with hypertension but says nothing about confirmation or confounders, so it is not expected here."
+
+- id: gold-B-03
+  type: direct
+  zone: B
+  question: "When is a nonsteroidal mineralocorticoid receptor antagonist recommended for people with chronic kidney disease and albuminuria, what monitoring is needed after starting it, and when can it be started at the same time as an SGLT2 inhibitor?"
+  reference_answer: "ADA 11.8: to reduce CKD progression and cardiovascular events in people with CKD and albuminuria, a nonsteroidal MRA shown to be effective in clinical trials is recommended if eGFR is >=25 mL/min/1.73 m2; potassium levels should be monitored 1 month after initiation. ADA 11.9: simultaneous initiation of an SGLT2 inhibitor and a nonsteroidal MRA (finerenone) can be considered in adults with type 2 diabetes and UACR >=100 mg/g with eGFR 30-90 mL/min/1.73 m2 who are on a renin-angiotensin system inhibitor, based on evidence of safety and beneficial effects on albuminuria. RAS blockade should still be adjusted to the maximally tolerated dose. The ADA notes finerenone is currently the only nsMRA with proven clinical kidney and cardiovascular benefits, and that steroidal and nonsteroidal MRAs are not extrapolatable to each other."
+  evidence:
+    - source_file: ada_s11_07_kidney-and-cardiovascular-outcomes-of-mineralocorticoid-rece.md
+      snippet: "a nonsteroidal MRA that has been shown to be effective in clinical trials is recommended (if eGFR is ≥25 mL/min/1.73 m2)."
+    - source_file: ada_s11_07_kidney-and-cardiovascular-outcomes-of-mineralocorticoid-rece.md
+      snippet: "Potassium levels should be monitored 1 month after initiation."
+    - source_file: ada_s11_07_kidney-and-cardiovascular-outcomes-of-mineralocorticoid-rece.md
+      snippet: "There are two different classes of MRAs, steroidal and nonsteroidal, with one group not extrapolatable to the other"
+    - source_file: ada_s11_08_combination-therapy-considerations-to-optimize-kidney-and-ca.md
+      snippet: "Simultaneous initiation of an SGLT2 inhibitor and a nonsteroidal MRA (finerenone) can be considered in adults with type 2 diabetes and UACR ≥100 mg/g"
+    - source_file: ada_s11_08_combination-therapy-considerations-to-optimize-kidney-and-ca.md
+      snippet: "with eGFR 30–90 mL/min/1.73 m2 on a renin-angiotensin system inhibitor due to evidence of safety and beneficial effects on albuminuria."
+    - source_file: ada_s11_08_combination-therapy-considerations-to-optimize-kidney-and-ca.md
+      snippet: "all individuals should have their treatment for RAS blockade adjusted to the maximally tolerated dose, even when considering combination therapy with other treatments."
+    - source_file: ada_s11_05_blood-pressure-and-use-of-ace-inhibitors-and-angiotensin-rec.md
+      snippet: "Finerenone is currently the only nsMRA with proven clinical kidney and cardiovascular benefits."
+  confidence: high
+  note: "Only the ADA covers nonsteroidal MRAs. AHA/ACC mentions MRAs only for HFrEF (spironolactone or eplerenone, aha_acc_08 table 18), which is a different indication. Recommendation 11.8 itself is not restricted to type 2 diabetes; the supporting trials (FIDELIO-DKD, FIGARO-DKD) enrolled people with type 2 diabetes."
+
+- id: gold-B-04
+  type: direct
+  zone: B
+  question: "Which kidney-protective medicines should be avoided in pregnancy, what should be done for people of childbearing potential who are taking them, and which antihypertensives are considered effective and safe in pregnancy?"
+  reference_answer: "During pregnancy, ACE inhibitors, ARBs, direct renin inhibitors, MRAs, SGLT2 inhibitors, and neprilysin inhibitors are contraindicated because they may cause fetal damage. ADA 11.10: kidney-protective medications potentially harmful in pregnancy should be avoided in sexually active individuals of childbearing potential who are not using reliable contraception, and, if used, should be switched before conception to kidney-protective medications considered safer during pregnancy; people intending to become pregnant should switch from an ACE inhibitor or ARB, renin inhibitor, MRA, or neprilysin inhibitor to an alternative antihypertensive approved during pregnancy. Antihypertensives known to be effective and safe in pregnancy are methyldopa, labetalol, and long-acting nifedipine; hydralazine may be considered for acute management of hypertension in pregnancy or severe preeclampsia. Diuretics are not recommended for blood pressure management in pregnancy but may be used in late-stage pregnancy if needed for volume management."
+  evidence:
+    - source_file: ada_s11_09_use-of-kidney-protective-medications-in-pregnancy.md
+      snippet: "During pregnancy, treatment with ACE inhibitors, ARBs, direct renin inhibitors, MRAs, SGLT2 inhibitors, and neprilysin inhibitors is contraindicated, as they may cause fetal damage."
+    - source_file: ada_s11_09_use-of-kidney-protective-medications-in-pregnancy.md
+      snippet: "Kidney-protective medications that are potentially harmful in pregnancy should be avoided in sexually active individuals of childbearing potential who are not using reliable contraception"
+    - source_file: ada_s11_09_use-of-kidney-protective-medications-in-pregnancy.md
+      snippet: "should be switched prior to conception to kidney-protective medications considered safer during pregnancy."
+    - source_file: ada_s11_09_use-of-kidney-protective-medications-in-pregnancy.md
+      snippet: "people intending to become pregnant should switch from an ACE inhibitor or ARB, renin inhibitor, MRA, or neprilysin inhibitor to an alternative antihypertensive medication"
+    - source_file: ada_s11_09_use-of-kidney-protective-medications-in-pregnancy.md
+      snippet: "Antihypertensive drugs known to be effective and safe in pregnancy include methyldopa, labetalol, and long-acting nifedipine,"
+    - source_file: ada_s11_09_use-of-kidney-protective-medications-in-pregnancy.md
+      snippet: "while hydralazine may be considered in the acute management of hypertension in pregnancy or severe preeclampsia"
+    - source_file: ada_s11_09_use-of-kidney-protective-medications-in-pregnancy.md
+      snippet: "Diuretics are not recommended for blood pressure management in pregnancy but may be used during late-stage pregnancy if needed for volume management"
+  confidence: high
+  note: "Only the ADA text covers this in the corpus. NICE NG136 points to its guideline on hypertension in pregnancy, and ADA points to its section 15 (diabetes in pregnancy); neither target is in the corpus, so do not expect content from them."
+
+- id: gold-B-05
+  type: direct
+  zone: B
+  question: "Is there a recommended blood pressure target or preferred antihypertensive drug class for people with hypertension after a kidney transplant?"
+  reference_answer: "No. AHA/ACC (5.3.8.1) states there is insufficient evidence to support specific recommendations on BP targets or recommended agents for kidney transplant recipients. There are no robust trials in post-transplant patients comparing BP targets or drug choices; a systematic review did not find that any BP-lowering class reduced the risk of graft loss, withdrawal because of adverse events, death, cardiovascular outcomes, or kidney outcomes compared with placebo/other classes; and one trial of 188 recipients randomized to spironolactone versus placebo for 3 years found no difference in kidney function or proteinuria. Context: hypertension is common after transplantation (pre-existing kidney disease, immunosuppressive medications, allograft pathology); calcineurin inhibitor-based regimens are associated with a 70% to 90% prevalence of hypertension, and masked hypertension was highly prevalent in one study."
+  evidence:
+    - source_file: aha_acc_09_5-3-8-1-hypertension-after-kidney-transplantation.md
+      snippet: "Overall, there is insufficient evidence to support specific recommendations on BP targets or recommended agents for kidney transplant recipients."
+    - source_file: aha_acc_09_5-3-8-1-hypertension-after-kidney-transplantation.md
+      snippet: "There are no robust trials in post-transplant patients comparing different BP targets or drug choices."
+    - source_file: aha_acc_09_5-3-8-1-hypertension-after-kidney-transplantation.md
+      snippet: "A systematic review did not find that any BP-lowering medication class reduced the risk of graft loss,"
+    - source_file: aha_acc_09_5-3-8-1-hypertension-after-kidney-transplantation.md
+      snippet: "randomized patients to spironolactone versus placebo for 3 years and found no difference in kidney function or proteinuria."
+    - source_file: aha_acc_09_5-3-8-1-hypertension-after-kidney-transplantation.md
+      snippet: "Calcineurin inhibitor-based immunosuppression regimens are associated with a high (70% to 90%) prevalence of hypertension."
+  confidence: high
+  note: "Only AHA/ACC covers kidney transplantation. The section is not diabetes-specific. A good answer must not invent a target from other sections; 'no specific recommendation' is the correct answer."
+
+- id: gold-B-06
+  type: bridge
+  zone: B
+  question: "According to the ADA, should treatment with an ACE inhibitor or ARB be continued when serum creatinine rises, and under what conditions?"
+  reference_answer: "ADA S10 says elevations in serum creatinine up to 30% from baseline with ACE inhibitors or ARBs must not be confused with AKI (defined as a rapid decline in kidney function, typically within hours to days), and refers to section 11 for more on AKI. ADA S11 11.6d: continue renin-angiotensin system blockade for mild to moderate increases in serum creatinine (<=30%) in individuals who have no signs of extracellular fluid volume depletion. The S11 text adds that when increases in serum creatinine reach 30% without associated hyperkalemia, RAS blockade should be continued; ACE inhibitors and ARBs should be uptitrated as tolerated, since the trials used maximum tolerated doses; and in an analysis of people who had an ACE inhibitor or ARB stopped (usually due to hyperkalemia or AKI), those who restarted had better long-term kidney outcomes and lower mortality. Monitoring (11.6b): check for a drop in eGFR and an increase in serum potassium at initiation and periodically as clinically appropriate when ACE inhibitors, ARBs, and MRAs are used."
+  evidence:
+    - source_file: ada_s10_04_pharmacologic-interventions-recommendations.md
+      snippet: "Elevations in serum creatinine (up to 30% from baseline) with ACE inhibitors or ARBs must not be confused with AKI"
+    - source_file: ada_s10_04_pharmacologic-interventions-recommendations.md
+      snippet: "For more information on AKI, see section 11, “Chronic Kidney Disease and Risk Management.”"
+    - source_file: ada_s10_04_pharmacologic-interventions-recommendations.md
+      snippet: "AKI is defined as a rapid decline in kidney function, typically within a short period (hours to days),"
+    - source_file: ada_s11_05_blood-pressure-and-use-of-ace-inhibitors-and-angiotensin-rec.md
+      snippet: "Continue renin-angiotensin system blockade for mild to moderate increases in serum creatinine (≤30%) in individuals who have no signs of extracellular fluid volume depletion."
+    - source_file: ada_s11_05_blood-pressure-and-use-of-ace-inhibitors-and-angiotensin-rec.md
+      snippet: "when increases in serum creatinine reach 30% without associated hyperkalemia, RAS blockade should be continued"
+    - source_file: ada_s11_05_blood-pressure-and-use-of-ace-inhibitors-and-angiotensin-rec.md
+      snippet: "found that those who restarted the ACE inhibitor or ARB had better long-term kidney outcomes and lower mortality"
+    - source_file: ada_s11_05_blood-pressure-and-use-of-ace-inhibitors-and-angiotensin-rec.md
+      snippet: "Monitor for drop in eGFR and increase in serum potassium levels at initiation and periodically as clinically appropriate when ACE inhibitors, ARBs, and"
+    - source_file: ada_s10_04_pharmacologic-interventions-recommendations.md
+      snippet: "Monitor for drop in eGFR and for increase in serum potassium levels at initiation and periodically as clinically appropriate when ACE inhibitors, ARBs, and"
+  confidence: high
+  note: "The question names the ADA only; the bridge is the S10 page that flags creatinine rises as not AKI and points to section 11, where the continuation rule lives. Real pointer: ADA S10 'For more information on AKI, see section 11'. S11 has no AKI section as such; the continuation rule 11.6d is the relevant S11 content. The monitoring statement is the same in S10 (10.11) and S11 (11.6b), apart from 'and for increase' vs 'and increase'; either file counts as evidence for it. AHA/ACC 5.2.9 and 5.3.8 cover the same topic (eGFR dip up to 30%, recheck 2 to 4 weeks after starting); an answer that adds them with attribution is acceptable but the question asks for the ADA position."
+
+- id: gold-B-07
+  type: bridge
+  zone: B
+  question: "According to the ADA, how should metformin be handled as kidney function declines, and which GLP-1 receptor agonists should be avoided when kidney function is low?"
+  reference_answer: "ADA S11 says kidney beneficial effects should be considered when selecting glucose-lowering agents and refers to section 9. ADA S9 (CKD subsection): metformin is a therapeutic agent in CKD because of its efficacy and safety profile, but has no documented direct kidney benefit; it should not be started if eGFR is <45 mL/min/1.73 m2; in those already taking it, the dose should be reduced once eGFR is <45 and it should be stopped once eGFR is <30 mL/min/1.73 m2. The GLP-1 RAs lixisenatide and exenatide, which require the kidneys for elimination, should be avoided with eGFR <=30 mL/min/1.73 m2 or creatinine clearance <=30 mL/min, respectively. ADA S11 adds that exenatide and lixisenatide should not be used in people on dialysis."
+  evidence:
+    - source_file: ada_s11_06_direct-kidney-effects-of-glucose-lowering-medications.md
+      snippet: "Kidney beneficial effects should be considered when selecting agents for glucose lowering (see section 9, “Pharmacologic Approaches to Glycemic Treatment”)."
+    - source_file: ada_s9_03_glucose-lowering-therapy-for-people-with-chronic-kidney-dise.md
+      snippet: "However, there is no documented direct kidney benefit."
+    - source_file: ada_s9_03_glucose-lowering-therapy-for-people-with-chronic-kidney-dise.md
+      snippet: "Importantly, metformin should not be started in those whose eGFR is <45 mL/min/1.73 m2."
+    - source_file: ada_s9_03_glucose-lowering-therapy-for-people-with-chronic-kidney-dise.md
+      snippet: "the dose of metformin should be reduced once eGFR is <45 mL/min/1.73 m2 and should be stopped once eGFR is <30 mL/min/1.73 m2"
+    - source_file: ada_s9_03_glucose-lowering-therapy-for-people-with-chronic-kidney-dise.md
+      snippet: "The GLP-1 RAs lixisenatide and exenatide, which require the kidneys for elimination, should be avoided in individuals with eGFR ≤30 mL/min/1.73 m2"
+    - source_file: ada_s9_03_glucose-lowering-therapy-for-people-with-chronic-kidney-dise.md
+      snippet: "or with creatinine clearance ≤30 mL/min, respectively"
+    - source_file: ada_s11_10_treatment-for-severe-chronic-kidney-disease-and-kidney-failu.md
+      snippet: "As mentioned before, exenatide and lixisenatide should not be used in individuals on dialysis."
+  confidence: high
+  note: "The question names the ADA only; the bridge is the S11 page that points to section 9, where the metformin and GLP-1 RA kidney rules live. Real pointer: ADA S11 'see section 9, Pharmacologic Approaches to Glycemic Treatment'. The reverse pointer also exists (S9 CKD subsection: 'See section 11 ... for more details about prevention and treatment of CKD'). 'Respectively' in the source pairs lixisenatide with eGFR and exenatide with creatinine clearance; keep as written. NICE NG28 also says people with eGFR <30 cannot take metformin (ng28_21); an answer adding that with attribution is acceptable."
+
+- id: gold-B-08
+  type: bridge
+  zone: B
+  question: "According to NICE's guideline on managing type 2 diabetes in adults, when should antihypertensive drug treatment be offered or discussed for an adult with type 2 diabetes and renal disease, and is a lower threshold used because of kidney disease?"
+  reference_answer: "NG28 section 1.44 no longer contains hypertension recommendations; it refers to NICE's guideline on hypertension in adults (NG136), says diagnosis, treatment and monitoring are broadly the same for people with type 2 diabetes, and that any different approach is specified there. NG136 1.4.9: offer antihypertensive drug treatment in addition to lifestyle advice to adults of any age with persistent stage 2 hypertension (clinic blood pressure 160/100 mmHg or more), using clinical judgement for frailty or multimorbidity. NG136 1.4.10: discuss starting drug treatment, in addition to lifestyle advice, with adults under 80 with persistent stage 1 hypertension who have one or more of: target organ damage, established cardiovascular disease, renal disease, diabetes, or an estimated 10-year cardiovascular risk of 10% or more. No lower threshold: the committee found no evidence that thresholds should differ in type 2 diabetes; the previous type 2 diabetes recommendation to start treatment if lifestyle measures did not reduce blood pressure below 140/80 mmHg, or 130/80 mmHg with kidney, cerebrovascular or eye disease, was not retained because the evidence was insufficient to recommend a different threshold for this subgroup."
+  evidence:
+    - source_file: ng28_27_1-44-diagnosing-and-managing-hypertension.md
+      snippet: "For recommendations on hypertension in people with type 2 diabetes, see NICE's guideline on hypertension in adults."
+    - source_file: ng28_27_1-44-diagnosing-and-managing-hypertension.md
+      snippet: "When a different approach is needed for people with type 2 diabetes, this is specified in the hypertension guideline."
+    - source_file: ng136_03_starting-antihypertensive-drug-treatment.md
+      snippet: "Offer antihypertensive drug treatment in addition to lifestyle advice to adults of any age with persistent stage 2 hypertension."
+    - source_file: ng136_03_starting-antihypertensive-drug-treatment.md
+      snippet: "people with a clinic blood pressure of 160/ 100 mmHg or more (stage 2 hypertension)."
+    - source_file: ng136_03_starting-antihypertensive-drug-treatment.md
+      snippet: "with adults aged under 80 with persistent stage 1 hypertension who have 1 or more of the following:"
+    - source_file: ng136_03_starting-antihypertensive-drug-treatment.md
+      snippet: "• target organ damage • established cardiovascular disease • renal disease • diabetes"
+    - source_file: ng136_03_starting-antihypertensive-drug-treatment.md
+      snippet: "The committee agreed that there was no evidence to suggest that thresholds for starting treatment should be different in people with type 2 diabetes."
+    - source_file: ng136_03_starting-antihypertensive-drug-treatment.md
+      snippet: "below 140/80 mmHg or 130/ 80 mmHg in the presence of kidney, cerebrovascular or eye disease."
+    - source_file: ng136_03_starting-antihypertensive-drug-treatment.md
+      snippet: "insufficient evidence to recommend a different threshold for starting treatment for this subgroup."
+  confidence: high
+  note: "Real pointer: NG28 1.44 -> NICE hypertension guideline (NG136), the same pointer used in gold-A-05/A-06, here leading to the zone B content on renal disease. NG136 also points to NICE's CKD guideline for CKD-specific blood pressure control; that guideline is not in the corpus and is not part of this answer. NG136 1.4.13 (over 80, stage 1, clinic blood pressure over 150/90 mmHg: consider treatment) is acceptable extra detail."
+
+- id: gold-B-09
+  type: comparison
+  zone: B
+  implicit: true   # the question does not ask for a comparison; the retriever must find both guidelines and the answer must report each position
+  expected_guidelines: [ADA, AHA/ACC]
+  question: "When is an ACE inhibitor or ARB recommended for people with hypertension and chronic kidney disease?"
+  reference_answer: "The guidelines differ in detail, and a good answer says so. ADA (11.6a, people with diabetes): in nonpregnant people with diabetes and hypertension, an ACE inhibitor or ARB is recommended for moderately increased albuminuria (UACR 30-299 mg/g creatinine) and strongly recommended for severely increased albuminuria (UACR >=300 mg/g creatinine) and/or eGFR <60 mL/min/1.73 m2, at the maximally tolerated dose, to prevent kidney disease progression and reduce cardiovascular events; if one class is not tolerated, substitute the other. 11.6c: not recommended for primary prevention of CKD in people with diabetes who have normal blood pressure, normal UACR (<30 mg/g creatinine) and normal eGFR. The ADA figure note says ACEi or ARB should be first-line for hypertension when albuminuria is present; otherwise a dihydropyridine CCB or diuretic can also be considered. AHA/ACC (5.3.8, adults with hypertension and CKD): for CKD with eGFR <60 mL/min/1.73 m2 and albuminuria >=30 mg/g, RAASi (ACEi or ARB, not both) is recommended to decrease CVD and delay kidney disease progression; the synopsis says ACEi or ARB is recommended for initial treatment of hypertension in CKD with moderate or severe albuminuria (>=30 mg/g), may be considered with lower albuminuria (<30 mg/g) based on expert opinion, is also appropriate in stage 1 or 2 CKD when moderate or severe albuminuria is present, and can be continued at eGFR <30. So both anchor the recommendation on albuminuria >=30 mg/g; the ADA also strongly recommends it for eGFR <60 on its own ('and/or'), and the AHA/ACC formal recommendation states eGFR <60 together with albuminuria >=30, with lower-albuminuria use left to expert opinion. Both say not to combine an ACE inhibitor with an ARB."
+  evidence:
+    - source_file: ada_s11_05_blood-pressure-and-use-of-ace-inhibitors-and-angiotensin-rec.md
+      snippet: "is recommended for those with moderately increased albuminuria (UACR 30–299 mg/g creatinine)"
+    - source_file: ada_s11_05_blood-pressure-and-use-of-ace-inhibitors-and-angiotensin-rec.md
+      snippet: "is strongly recommended for those with severely increased albuminuria (UACR ≥300 mg/g creatinine) and/or eGFR <60 mL/min/1.73 m2"
+    - source_file: ada_s11_05_blood-pressure-and-use-of-ace-inhibitors-and-angiotensin-rec.md
+      snippet: "If one class is not tolerated, the other should be substituted."
+    - source_file: ada_s11_05_blood-pressure-and-use-of-ace-inhibitors-and-angiotensin-rec.md
+      snippet: "An ACE inhibitor or an ARB is not recommended for the primary prevention of CKD in people with diabetes who have normal blood pressure,"
+    - source_file: ada_s11_05_blood-pressure-and-use-of-ace-inhibitors-and-angiotensin-rec.md
+      snippet: "†ACEi or ARB (at maximal tolerated doses) should be first-line therapy for hypertension when albuminuria is present."
+    - source_file: ada_s11_05_blood-pressure-and-use-of-ace-inhibitors-and-angiotensin-rec.md
+      snippet: "Therefore, the combined use of ACE inhibitors and ARBs should be avoided."
+    - source_file: aha_acc_08_5-3-8-hypertension-treatment-in-patients-with-ckd.md
+      snippet: "CKD as identified by eGFR <60 mL/min/1.73 m2 with albuminuria of ≥30 mg/g, RAASi (either with ACEi or ARB but not both) is recommended"
+    - source_file: aha_acc_08_5-3-8-hypertension-treatment-in-patients-with-ckd.md
+      snippet: "severe albuminuria (≥30 mg/g) and may be considered for those with lower level albuminuria (<30 mg/g) based on expert opinion."
+    - source_file: aha_acc_08_5-3-8-hypertension-treatment-in-patients-with-ckd.md
+      snippet: "ACEi or ARB is also appropriate for less-severe CKD (stage 1 or 2) when moderate or severe albuminuria is present."
+    - source_file: aha_acc_08_5-3-8-hypertension-treatment-in-patients-with-ckd.md
+      snippet: "can be continued in people with eGFR <30 mL/ min/1.73 m2"
+  confidence: high
+  note: "The ADA recommendation is for people with diabetes; the AHA/ACC CKD section is for adults with hypertension and CKD generally. AHA/ACC 5.3.1 (aha_acc_07, zone A) states the diabetes-specific rule as eGFR <60 'or' albuminuria >=30 mg/g; an answer citing it with attribution is acceptable, but it must not be presented as the CKD-section wording. NICE is not required: its CKD guideline is not in the corpus, but an answer that adds NG136's step 1 rule (ACE inhibitor or ARB for adults with type 2 diabetes, see gold-A-09) with attribution is acceptable. The question names no guideline and does not ask for a comparison."
+
+- id: gold-B-10
+  type: comparison
+  zone: B
+  explicit_control: true   # deliberately asks for a comparison; kept as a control against the implicit questions
+  expected_guidelines: [NICE, ADA]
+  question: "How do NICE and the ADA differ on glucose-lowering medicines for adults with type 2 diabetes and chronic kidney disease, particularly SGLT2 inhibitors and GLP-1 receptor agonists?"
+  reference_answer: "NICE NG28 (1.18): eGFR 30 ml/min/1.73 m2 or more, offer modified-release metformin and an SGLT-2 inhibitor (SGLT-2 inhibitor monotherapy if metformin is contraindicated or not tolerated); eGFR 20 to less than 30, offer either dapagliflozin or empagliflozin and a DPP-4 inhibitor (people with eGFR <30 cannot take metformin); eGFR less than 20, consider a DPP-4 inhibitor; if a DPP-4 inhibitor is contraindicated, not tolerated or not effective, consider pioglitazone or an insulin-based treatment. For further medicines (1.30.1): consider adding a DPP-4 inhibitor, then pioglitazone, a sulfonylurea (if eGFR 30 or more) or an insulin-based treatment. NICE did not recommend semaglutide, any other GLP-1 receptor agonist or tirzepatide for people with eGFR 30 or more because subcutaneous semaglutide was not cost effective in its economic model, despite clinically important benefits in the FLOW trial; GLP-1 RAs do not appear among NICE's options for lower eGFR bands either. ADA: with eGFR 20-60 mL/min/1.73 m2 and/or albuminuria, an SGLT2 inhibitor or GLP-1 RA with demonstrated benefit should be used for glycemic management, slowing CKD progression and reducing cardiovascular events, irrespective of A1C (9.10); SGLT2 inhibitors should be initiated at eGFR >=20 and can continue until kidney failure (11.7a); a GLP-1 RA with demonstrated benefit is recommended to reduce kidney disease progression and cardiovascular risk (11.7b); in advanced CKD (eGFR <30) a GLP-1 RA is preferred for glycemic management due to lower hypoglycemia risk and for cardiovascular event reduction (9.11). So both centre on SGLT2 inhibitors, but the ADA recommends GLP-1 RAs as a kidney- and heart-protective option (preferred in advanced CKD), whereas NICE did not recommend them for eGFR 30 or more on cost-effectiveness grounds, does not list them among its options at lower eGFR, and uses DPP-4 inhibitors for glycaemic control at low eGFR."
+  evidence:
+    - source_file: ng28_19_1-18-people-with-chronic-kidney-disease.md
+      snippet: "Offer modified-release metformin and an SGLT-2 inhibitor."
+    - source_file: ng28_19_1-18-people-with-chronic-kidney-disease.md
+      snippet: "If metformin is contraindicated or not tolerated, offer monotherapy with an SGLT-2 inhibitor."
+    - source_file: ng28_19_1-18-people-with-chronic-kidney-disease.md
+      snippet: "• either dapagliflozin or empagliflozin and • a DPP-4 inhibitor."
+    - source_file: ng28_19_1-18-people-with-chronic-kidney-disease.md
+      snippet: "For adults with type 2 diabetes and an eGFR of less than 20 ml/min/1.73 m 2, consider a DPP-4 inhibitor."
+    - source_file: ng28_19_1-18-people-with-chronic-kidney-disease.md
+      snippet: "• pioglitazone or • an insulin-based treatment."
+    - source_file: ng28_21_egfr-of-20-ml-min-1-73-m2-or-more-and-less-than-30-ml-min-1.md
+      snippet: "People with an eGFR of less than 30 ml/min/1.73 m 2 cannot take metformin."
+    - source_file: ng28_26_1-30-people-with-chronic-kidney-disease.md
+      snippet: "－ a sulfonylurea (if their eGFR is 30 ml/min/1.73 m 2 or more) or"
+    - source_file: ng28_20_egfr-of-30-ml-min-1-73-m2-or-more.md
+      snippet: "subcutaneous semaglutide was not cost effective in the economic model."
+    - source_file: ng28_20_egfr-of-30-ml-min-1-73-m2-or-more.md
+      snippet: "the committee did not recommend semaglutide, any other GLP-1 receptor agonists or tirzepatide for this population."
+    - source_file: ada_s9_01_pharmacologic-therapy-for-adults-with-type2-diabetes-recomme.md
+      snippet: "an SGLT2 inhibitor or GLP-1 RA with demonstrated benefit in this population should be used for both glycemic management and for slowing progression of CKD"
+    - source_file: ada_s9_01_pharmacologic-therapy-for-adults-with-type2-diabetes-recomme.md
+      snippet: "a GLP-1 RA is preferred for glycemic management due to lower risk of hypoglycemia and for cardiovascular event reduction."
+    - source_file: ada_s11_06_direct-kidney-effects-of-glucose-lowering-medications.md
+      snippet: "SGLT2 inhibitors should be initiated in individuals with eGFR ≥20 mL/min/1.73 m2 but can safely continue until kidney failure."
+    - source_file: ada_s11_06_direct-kidney-effects-of-glucose-lowering-medications.md
+      snippet: "a glucagon-like peptide 1 agonist with demonstrated benefit in this population is recommended."
+    - source_file: ada_s9_03_glucose-lowering-therapy-for-people-with-chronic-kidney-dise.md
+      snippet: "Preferred medications for glucose management in individuals with CKD are GLP-1 RAs and SGLT2 inhibitors"
+  confidence: high
+  note: "NICE's statement on GLP-1 RAs is explicit only for the eGFR 30 or more population (ng28_20); for lower eGFR, GLP-1 RAs are simply absent from the recommended options, so an answer should not claim NICE explicitly rejects them there. SGLT2 initiation at eGFR 20 is stated in both ADA S11 (11.7a, '>=20') and ADA S9 ('above 20'); either file counts. The ADA statement that people on dialysis can be started or continued on GLP-1-based therapy not dependent on kidney clearance appears in both S9 (9.11) and S11 (11.11b); either file counts if an answer includes it."
+
+- id: gold-C-01
+  type: comparison
+  zone: C
+  implicit: true   # the question does not ask for a comparison; a good answer reports each guideline's position unprompted
+  expected_guidelines: [NICE, AHA/ACC]
+  question: "How is cardiovascular risk estimated when deciding whether an adult with hypertension but no cardiovascular disease should start blood pressure-lowering medication, and what risk level matters?"
+  reference_answer: "The guidelines differ, and a good answer says so. NICE NG136: use a formal estimation of cardiovascular risk to discuss prognosis and healthcare options (1.3.1); estimate risk in line with NICE's guideline on cardiovascular disease, using clinic blood pressure measurements (1.3.2). Discuss starting drug treatment with adults under 80 with persistent stage 1 hypertension who have target organ damage, established cardiovascular disease, renal disease, diabetes, or an estimated 10-year cardiovascular risk of 10% or more (1.4.10); consider treatment for adults under 60 with stage 1 hypertension and a 10-year risk below 10%, bearing in mind that 10-year risk may underestimate lifetime risk (1.4.12). The recommendations do not name a tool; the committee rationale says QRISK was specified as the risk tool (in its economic model) because NICE recommends it and it is most likely to be used in practice. AHA/ACC: use the PREVENT equations to estimate 10-year CVD risk in adults with hypertension without clinical CVD. All adults with hypertension start medication at average SBP >=140 or DBP >=90 mm Hg; adults with diabetes, CKD, or 10-year CVD risk >=7.5% by PREVENT start at SBP >=130 or DBP >=80 mm Hg; with risk <7.5%, start if SBP >=130 or DBP >=80 mm Hg persists after a 3- to 6-month trial of lifestyle intervention. Both guidelines treat diabetes itself as a reason for treatment at the lower threshold or for discussing treatment, without needing a risk score."
+  evidence:
+    - source_file: ng136_02_1-3-assessing-cardiovascular-risk-and-target-organ-damage.md
+      snippet: "Use a formal estimation of cardiovascular risk to discuss prognosis and healthcare options with people with hypertension,"
+    - source_file: ng136_02_1-3-assessing-cardiovascular-risk-and-target-organ-damage.md
+      snippet: "Use clinic blood pressure measurements to calculate cardiovascular risk."
+    - source_file: ng136_03_starting-antihypertensive-drug-treatment.md
+      snippet: "• diabetes • an estimated 10‑year risk of cardiovascular disease of 10% or more."
+    - source_file: ng136_03_starting-antihypertensive-drug-treatment.md
+      snippet: "aged under 60 with stage 1 hypertension and an estimated 10‑year risk below 10%."
+    - source_file: ng136_03_starting-antihypertensive-drug-treatment.md
+      snippet: "QRISK was specified as the risk tool because it is recommended by NICE for risk calculation and most likely to be used in practice."
+    - source_file: aha_acc_01_1-4-scope-of-the-guideline.md
+      snippet: "the writing committee recommends the use of PREVENT to estimate 10-year risk for CVD for adults with hypertension without clinical CVD"
+    - source_file: aha_acc_02_5-2-2-bp-treatment-threshold-and-the-use-of-cvd-risk-estimat.md
+      snippet: "In all adults with hypertension, initiation of medications to lower BP is recommended when average SBP is ≥140 mm Hg"
+    - source_file: aha_acc_02_5-2-2-bp-treatment-threshold-and-the-use-of-cvd-risk-estimat.md
+      snippet: "with diabetes or CKD or at increased short-term CVD risk (ie, estimated 10-year CVD risk ≥7.5% based on PREVENT*),"
+    - source_file: aha_acc_02_5-2-2-bp-treatment-threshold-and-the-use-of-cvd-risk-estimat.md
+      snippet: "BP is recommended if average SBP remains ≥130 mm Hg after a 3- to 6-month trial of lifestyle intervention"
+  confidence: medium
+  note: "Same topic as gold-C-08, but here the question names no guideline and does not ask for a comparison. NICE's 'stage 1' and AHA/ACC's BP categories are defined differently and the definitions are not in these files; answers should not equate them. NICE 1.3.2 points to NICE's cardiovascular disease guideline, which is NOT in the corpus, so the answer must not describe that guideline's content. 'QRISK' appears only in the committee rationale. ADA S10 primary-prevention text uses 'higher cardiovascular risk' / 'ASCVD risk factors' without naming a risk tool, so ADA is not an expected guideline here."
+
+- id: gold-C-02
+  type: direct
+  zone: C
+  question: "What statin therapy is recommended for adults with diabetes who do not have atherosclerotic cardiovascular disease, and how does it change with age and with higher cardiovascular risk?"
+  reference_answer: "Without ASCVD (aged 40-75): moderate-intensity statin therapy in addition to lifestyle therapy (10.18). At higher cardiovascular risk, including one or more additional ASCVD risk factors: high-intensity statin therapy to reduce LDL cholesterol by >=50% of baseline and to reach an LDL cholesterol goal of <70 mg/dL (<1.8 mmol/L) (10.20). For those at higher risk, especially with multiple additional ASCVD risk factors and LDL cholesterol >=70 mg/dL (>=1.8 mmol/L), it may be reasonable to add ezetimibe or a PCSK9 inhibitor to maximum tolerated statin therapy (10.21). Other ages: aged 20-39 with additional ASCVD risk factors, it may be reasonable to initiate statin therapy in addition to lifestyle therapy (10.19); aged >75 already on a statin, it is reasonable to continue (10.22); aged >75, it may be reasonable to initiate moderate-intensity statin therapy after discussing potential benefits and risks (10.23). Statin intolerance: bempedoic acid is recommended as an alternative cholesterol-lowering plan (10.24)."
+  evidence:
+    - source_file: ada_s10_07_primary-prevention.md
+      snippet: "For people with diabetes aged 40–75 years without ASCVD, use moderate-intensity statin therapy in addition to lifestyle therapy."
+    - source_file: ada_s10_07_primary-prevention.md
+      snippet: "high-intensity statin therapy is recommended to reduce LDL cholesterol by ≥50% of baseline and to obtain an LDL cholesterol goal of <70 mg/dL (<1.8 mmol/L)."
+    - source_file: ada_s10_07_primary-prevention.md
+      snippet: "it may be reasonable to add ezetimibe or a proprotein convertase subtilisin/ kexin type 9 (PCSK9) inhibitor to maximum tolerated statin therapy."
+    - source_file: ada_s10_07_primary-prevention.md
+      snippet: "For people with diabetes aged 20–39 years with additional ASCVD risk factors, it may be reasonable to initiate statin therapy in addition to lifestyle therapy."
+    - source_file: ada_s10_07_primary-prevention.md
+      snippet: "In adults with diabetes aged >75 years already on statin therapy, it is reasonable to continue statin treatment."
+    - source_file: ada_s10_07_primary-prevention.md
+      snippet: "it may be reasonable to initiate moderate-intensity statin therapy after discussion of potential benefits and risks."
+  confidence: high
+  note: "Only ADA covers statins in the corpus (AHA/ACC mentions statins only as a predictor in risk equations; the NICE files have no lipid recommendations), so the question names no guideline."
+
+- id: gold-C-03
+  type: direct
+  zone: C
+  question: "When should aspirin be used to prevent cardiovascular events in people with diabetes, at what dose, and what is the alternative for someone with a documented aspirin allergy?"
+  reference_answer: "Secondary prevention: aspirin 75-162 mg/day in people with diabetes and a history of ASCVD (10.33). With ASCVD and documented aspirin allergy, clopidogrel 75 mg/day should be used (10.34a). Primary prevention: aspirin 75-162 mg/day may be considered in people with diabetes at increased cardiovascular risk, after a comprehensive discussion of the benefits versus the comparable increased risk of bleeding (10.36). Related: for stable coronary and/or peripheral artery disease with low bleeding risk, aspirin 81 mg daily plus rivaroxaban 2.5 mg twice daily should be considered (10.35); the length of dual antiplatelet therapy after acute coronary syndrome, acute ischemic stroke or TIA is decided by an interprofessional team including a cardiovascular or neurological specialist (10.34b)."
+  evidence:
+    - source_file: ada_s10_11_antiplatelet-agents-recommendations.md
+      snippet: "Use aspirin therapy (75–162 mg/day) as a secondary prevention strategy in those with diabetes and a history of ASCVD."
+    - source_file: ada_s10_11_antiplatelet-agents-recommendations.md
+      snippet: "For individuals with ASCVD and documented aspirin allergy, clopidogrel (75 mg/day) should be used."
+    - source_file: ada_s10_11_antiplatelet-agents-recommendations.md
+      snippet: "Aspirin therapy (75–162 mg/day) may be considered as a primary prevention strategy in those with diabetes who are at increased cardiovascular risk"
+    - source_file: ada_s10_11_antiplatelet-agents-recommendations.md
+      snippet: "after a comprehensive discussion with the individual on the benefits versus the comparable increased risk of bleeding."
+    - source_file: ada_s10_11_antiplatelet-agents-recommendations.md
+      snippet: "Combination therapy with 81 mg aspirin daily plus 2.5 mg rivaroxaban twice daily should be considered for individuals with stable coronary and/or peripheral artery disease"
+  confidence: high
+  note: "Only ADA covers antiplatelet therapy in the corpus. The rivaroxaban and DAPT points are extras; an answer covering the three asked items (secondary, allergy, primary) is complete."
+
+- id: gold-C-04
+  type: direct
+  zone: C
+  question: "Should adults with diabetes and no symptoms be screened for coronary artery disease or heart failure, and if so how?"
+  reference_answer: "Coronary artery disease: routine screening in asymptomatic individuals is not recommended, as it does not improve outcomes as long as ASCVD risk factors are treated (10.37a); consider investigations if there are signs or symptoms of cardiac or associated vascular disease (including carotid bruits, TIA, stroke, claudication, or PAD) or electrocardiographic abnormalities such as pathological Q waves (10.37b). Heart failure: consider screening adults with diabetes by measuring a natriuretic peptide (BNP or NT-proBNP) to facilitate prevention of stage C heart failure (10.38a); in asymptomatic individuals with abnormal natriuretic peptide levels, echocardiography is recommended to identify stage B heart failure (10.38b). Peripheral artery disease (related): ankle-brachial index screening is recommended in asymptomatic people with diabetes aged >=65, microvascular disease in any location, or foot complications or any end-organ damage from diabetes, if a PAD diagnosis would change management (10.39)."
+  evidence:
+    - source_file: ada_s10_12_screening.md
+      snippet: "routine screening for coronary artery disease is not recommended, as it does not improve outcomes as long as ASCVD risk factors are treated."
+    - source_file: ada_s10_12_screening.md
+      snippet: "Consider screening adults with diabetes by measuring a natriuretic peptide (B-type natriuretic peptide [BNP] or N-terminal pro-BNP [NT-proBNP])"
+    - source_file: ada_s10_12_screening.md
+      snippet: "In asymptomatic individuals with diabetes and abnormal natriuretic peptide levels, echocardiography is recommended to identify stage B heart failure."
+    - source_file: ada_s10_12_screening.md
+      snippet: "or electrocardiographic abnormalities (e.g., pathological Q waves)."
+  confidence: high
+  note: "Only ADA covers these screening questions in the corpus. NICE NG136 1.3.3 offers a 12-lead ECG to all people with hypertension (see gold-C-05), but as part of routine assessment, not as coronary screening; an answer need not mention it."
+
+- id: gold-C-05
+  type: direct
+  zone: C
+  question: "Which tests should be offered to everyone with hypertension to look for target organ damage and assess cardiovascular risk?"
+  reference_answer: "Recommendation 1.3.3: for all people with hypertension, offer to (1) test for protein in the urine by sending a urine sample for albumin to creatinine ratio, and test for haematuria using a reagent strip; (2) take a blood sample to measure HbA1c, electrolytes, creatinine, estimated glomerular filtration rate, total cholesterol and HDL cholesterol; (3) examine the fundi for hypertensive retinopathy; (4) arrange a 12-lead electrocardiograph."
+  evidence:
+    - source_file: ng136_02_1-3-assessing-cardiovascular-risk-and-target-organ-damage.md
+      snippet: "test for the presence of protein in the urine by sending a urine sample for estimation of the albumin to creatinine ratio"
+    - source_file: ng136_02_1-3-assessing-cardiovascular-risk-and-target-organ-damage.md
+      snippet: "take a blood sample to measure glycated haemoglobin (HbA1C), electrolytes, creatinine, estimated glomerular filtration rate, total cholesterol and HDL cholesterol"
+    - source_file: ng136_02_1-3-assessing-cardiovascular-risk-and-target-organ-damage.md
+      snippet: "• examine the fundi for the presence of hypertensive retinopathy • arrange for a 12‑lead electrocardiograph to be performed."
+  confidence: high
+  note: "Only NICE NG136 has this all-comers test list in the corpus. The section also points to NICE's chronic kidney disease guideline, which is not in the corpus."
+
+- id: gold-C-06
+  type: bridge
+  zone: C
+  question: "Which risk equation and threshold define increased cardiovascular risk for deciding when to start blood pressure medication, and why did the writing committee prefer it over the pooled cohort equations?"
+  reference_answer: "Section 5.2.2 defines increased short-term risk as a 10-year predicted risk for CVD events of >=7.5% based on PREVENT (Predicting Risk of cardiovascular disease EVENTs), and points to Section 1.4 (Scope of the Guideline), noting that PREVENT is validated for US adults aged 30 to 79. Section 1.4 explains the choice: the PCEs were derived from 20 338 White adults and 4288 Black adults with baseline examinations from the 1960s to the 1990s, whereas PREVENT was derived from contemporary data on 3.2 million individuals (baseline examinations 1992 to 2022) including a diverse sample of racial and ethnic groups; the PCEs estimate ASCVD risk (eg, MI, stroke) while PREVENT estimates total CVD (MI, stroke and HF); the PCEs apply to adults aged 40 to 79 not on statin therapy, while PREVENT applies to adults aged 30 to 79 and includes statin therapy as a predictor; PREVENT incorporates kidney function and a place-based social deprivation index; in 3.3 million US adults the PCEs overpredicted risk by 2-fold while PREVENT had excellent calibration, even by race and ethnic group."
+  evidence:
+    - source_file: aha_acc_02_5-2-2-bp-treatment-threshold-and-the-use-of-cvd-risk-estimat.md
+      snippet: "*Increased short-term or 10-year risk is defined as a 10-year predicted risk for CVD events of ≥7.5% based on PREVENT"
+    - source_file: aha_acc_02_5-2-2-bp-treatment-threshold-and-the-use-of-cvd-risk-estimat.md
+      snippet: "As described in Section 1.4 (“Scope of the Guideline”), the PREVENT equations are validated for US adults aged 30 to 79 years"
+    - source_file: aha_acc_01_1-4-scope-of-the-guideline.md
+      snippet: "The PCEs were derived from data on 20 338 White adults and 4288 Black adults with baseline examinations dating from the 1960s to the 1990s."
+    - source_file: aha_acc_01_1-4-scope-of-the-guideline.md
+      snippet: "PREVENT was derived from contemporary data from 3.2 million individuals with baseline examinations from 1992 to 2022"
+    - source_file: aha_acc_01_1-4-scope-of-the-guideline.md
+      snippet: "PREVENT is applicable to adults aged 30 to 79 years and includes statin therapy as a predictor,"
+    - source_file: aha_acc_01_1-4-scope-of-the-guideline.md
+      snippet: "PREVENT incorporates measures of kidney function,"
+    - source_file: aha_acc_01_1-4-scope-of-the-guideline.md
+      snippet: "PCEs overpredicted risk by 2-fold while PREVENT had excellent calibration, even when examined by race and ethnic group."
+  confidence: high
+  note: "The question names no guideline: the pooled cohort equations and the writing committee's choice appear only in AHA/ACC. Pointer is internal to AHA/ACC: the 5.2.2 synopsis says 'As described in Section 1.4 (Scope of the Guideline)'. The PCE comparison is only in 1.4, and the >=7.5% threshold only in 5.2.2 (also in the 5.2.7 footnote), so both files are needed. The sentence 'PREVENT estimates risk for total ... CVD (MI, stroke, and HF)' is split by Table 2 in the extracted file, so no snippet is taken from it."
+
+- id: gold-C-07
+  type: bridge
+  zone: C
+  question: "According to the ADA's standards on pharmacologic glucose-lowering treatment, should someone with type 2 diabetes and established atherosclerotic cardiovascular disease who already meets their glycemic goal on other medicines change treatment, and what do the ADA's cardiovascular recommendations add about combining the preferred drug classes?"
+  reference_answer: "The ADA glucose-lowering section (S9) says that for people with type 2 diabetes and established ASCVD or indicators of high ASCVD risk, HF, or CKD, an SGLT2 inhibitor and/or GLP-1 RA with demonstrated cardiovascular benefit is recommended independent of A1C, with or without metformin; individuals with these comorbidities already achieving their individualized glycemic goals with other medications may benefit from switching to these preferred medications to reduce risk of ASCVD, HF and/or CKD, and it points to section 10, 'Cardiovascular Disease and Risk Management'. Section 10 (10.40b-d) recommends an SGLT2 inhibitor and a GLP-1 RA with demonstrated cardiovascular benefit (each) to reduce cardiovascular events in people with type 2 diabetes and established ASCVD or multiple ASCVD risk factors (or CKD), and says combined therapy with both may be considered for additive reduction of the risk of adverse cardiovascular and kidney events in established ASCVD or multiple ASCVD risk factors."
+  evidence:
+    - source_file: ada_s9_02_glucose-lowering-therapy-for-people-with-cardiovascular-dise.md
+      snippet: "an SGLT2 inhibitor and/or GLP-1 RA with demonstrated cardiovascular benefit (Table 9.2) is recommended independent of A1C, with or without metformin use,"
+    - source_file: ada_s9_02_glucose-lowering-therapy-for-people-with-cardiovascular-dise.md
+      snippet: "Individuals with these comorbidities already achieving their individualized glycemic goals with other medications may benefit from switching to these preferred medications"
+    - source_file: ada_s9_02_glucose-lowering-therapy-for-people-with-cardiovascular-dise.md
+      snippet: "(see section 10, “Cardiovascular Disease and Risk Management,” and section 11, “Chronic Kidney Disease and Risk Management”)."
+    - source_file: ada_s10_13_treatment.md
+      snippet: "an SGLT2 inhibitor with demonstrated cardiovascular benefit is recommended to reduce the risk of cardiovascular events."
+    - source_file: ada_s10_13_treatment.md
+      snippet: "combined therapy with an SGLT2 inhibitor with demonstrated cardiovascular benefit and a GLP-1 RA with demonstrated cardiovascular benefit may be considered for additive reduction"
+  confidence: high
+  note: "Pointer is internal to ADA (S9 -> S10); S9 recommendation 9.7 (ada_s9_01) gives the same 'irrespective of A1C' position and is acceptable evidence for the first half, and the S9 Fig. 9.4/text in ada_s9_01 also points to section 10. The pointer also names section 11 (CKD), which is in the corpus but zone B; not needed here."
+
+- id: gold-C-08
+  type: comparison
+  zone: C
+  explicit_control: true   # deliberately asks for a comparison; kept as a control against the implicit questions
+  expected_guidelines: [NICE, AHA/ACC]
+  question: "How do NICE and AHA/ACC differ in the cardiovascular risk tool and risk threshold they use to decide on starting blood pressure medication in adults with hypertension?"
+  reference_answer: "NICE NG136: estimate cardiovascular risk formally, in line with NICE's guideline on cardiovascular disease, using clinic blood pressure (1.3.1-1.3.2); the committee rationale says QRISK was specified as the risk tool because NICE recommends it and it is most likely to be used in practice. The threshold is an estimated 10-year cardiovascular disease risk of 10% or more: discuss starting treatment with adults under 80 with persistent stage 1 hypertension and risk >=10% (or target organ damage, established CVD, renal disease or diabetes) (1.4.10), and consider treatment in adults under 60 with stage 1 hypertension and risk below 10% (1.4.12). AHA/ACC: PREVENT equations to estimate 10-year total CVD risk (MI, stroke and HF) in adults with hypertension without clinical CVD; the threshold is >=7.5%, above which (or with diabetes or CKD) medication starts at average SBP >=130 or DBP >=80 mm Hg; below 7.5%, start if SBP >=130 or DBP >=80 mm Hg persists after a 3- to 6-month lifestyle trial. AHA/ACC states that >=7.5% with PREVENT is roughly equivalent to Framingham >=15% and to 10-year ASCVD risk >=10% with the PCEs."
+  evidence:
+    - source_file: ng136_02_1-3-assessing-cardiovascular-risk-and-target-organ-damage.md
+      snippet: "Estimate cardiovascular risk in line with the recommendations on identifying and assessing cardiovascular disease risk in NICE's guideline on cardiovascular disease."
+    - source_file: ng136_03_starting-antihypertensive-drug-treatment.md
+      snippet: "QRISK was specified as the risk tool because it is recommended by NICE for risk calculation and most likely to be used in practice."
+    - source_file: ng136_03_starting-antihypertensive-drug-treatment.md
+      snippet: "• diabetes • an estimated 10‑year risk of cardiovascular disease of 10% or more."
+    - source_file: aha_acc_01_1-4-scope-of-the-guideline.md
+      snippet: "the writing committee recommends the use of PREVENT to estimate 10-year risk for CVD for adults with hypertension without clinical CVD"
+    - source_file: aha_acc_02_5-2-2-bp-treatment-threshold-and-the-use-of-cvd-risk-estimat.md
+      snippet: "*Increased short-term or 10-year risk is defined as a 10-year predicted risk for CVD events of ≥7.5% based on PREVENT"
+    - source_file: aha_acc_02_5-2-2-bp-treatment-threshold-and-the-use-of-cvd-risk-estimat.md
+      snippet: "The level of risk estimated by Framingham risk ≥15% is roughly equivalent to 10-year estimated CVD risk ≥7.5% with PREVENT"
+  confidence: medium
+  note: "Same topic as the implicit gold-C-01. NICE's tool name (QRISK) is from the committee rationale for an economic model, not a recommendation; the NICE cardiovascular disease guideline it points to is NOT in the corpus, so the answer must not add details of QRISK beyond this. NICE 10% and AHA/ACC 7.5% are on different tools and outcomes and must not be presented as directly comparable numbers. ADA does not name a risk tool in the zone C files."
+
+- id: gold-C-09
+  type: comparison
+  zone: C
+  implicit: true   # the question does not ask for a comparison; the retriever must find the guidelines and the answer must report each position
+  expected_guidelines: [NICE, ADA]
+  question: "What glucose-lowering medicines are recommended for adults with type 2 diabetes and heart failure?"
+  reference_answer: "The guidelines differ, and a good answer says so. NICE NG28 1.14 (heart failure with any ejection fraction unless specified): offer modified-release metformin and an SGLT-2 inhibitor (1.14.1); if metformin is contraindicated or not tolerated, offer SGLT-2 inhibitor monotherapy (1.14.2). ADA: in type 2 diabetes with HF (reduced or preserved ejection fraction), an SGLT2 inhibitor is recommended for glycemic management and prevention of HF hospitalizations irrespective of A1C (9.8), and to reduce the risk of worsening heart failure and cardiovascular death (10.41a); in type 2 diabetes, obesity and symptomatic HFpEF, the plan should include a dual GIP and GLP-1 RA or a GLP-1 RA with demonstrated benefit for HF symptoms and/or events (9.9a-b; 10.44d-e); metformin may be continued in stable heart failure if eGFR remains >30 mL/min/1.73 m2 but should be avoided in unstable or hospitalized individuals with heart failure (10.45). Both put an SGLT-2 inhibitor at the centre; NICE pairs it with modified-release metformin for everyone who can take metformin, while ADA adds GLP-1-based therapy for obesity with symptomatic HFpEF and frames metformin as something that may be continued in stable HF."
+  evidence:
+    - source_file: ng28_04_1-14-people-with-heart-failure-with-any-ejection-fraction-un.md
+      snippet: "For adults with type 2 diabetes and heart failure offer: • modified-release metformin, and • an SGLT-2 inhibitor."
+    - source_file: ng28_04_1-14-people-with-heart-failure-with-any-ejection-fraction-un.md
+      snippet: "If metformin is contraindicated or not tolerated, offer monotherapy with an SGLT-2 inhibitor."
+    - source_file: ada_s9_01_pharmacologic-therapy-for-adults-with-type2-diabetes-recomme.md
+      snippet: "an SGLT2 inhibitor is recommended for both glycemic management and prevention of HF hospitalizations (irrespective of A1C)"
+    - source_file: ada_s9_01_pharmacologic-therapy-for-adults-with-type2-diabetes-recomme.md
+      snippet: "the glucose-lowering treatment plan should include a dual glucose-dependent insulinotropic polypeptide (GIP) and GLP-1 RA with demonstrated benefits for HF-related symptoms"
+    - source_file: ada_s10_13_treatment.md
+      snippet: "an SGLT2 inhibitor (including SGLT1/2 inhibitor) with proven benefit in this population is recommended to reduce the risk of worsening heart failure and cardiovascular death."
+    - source_file: ada_s10_13_treatment.md
+      snippet: "metformin may be continued for glucose lowering if eGFR remains >30 mL/min/1.73 m2 but should be avoided in unstable or hospitalized individuals with heart failure."
+  confidence: high
+  note: "ADA states its HF position in both S9 (9.8, 9.9a-b) and S10 (10.41a, 10.44d-e, 10.45); either file counts as correct ADA evidence. NICE rationale for metformin + SGLT-2 in heart failure is in ng28_05 (also acceptable). AHA/ACC excludes heart failure from its scope, so it is not expected."
+
+- id: gold-C-10
+  type: comparison
+  zone: C
+  implicit: true   # the question does not ask for a comparison; the retriever must find the guidelines and the answer must report each position
+  expected_guidelines: [NICE, ADA]
+  question: "What glucose-lowering treatment is recommended for adults with type 2 diabetes and atherosclerotic cardiovascular disease?"
+  reference_answer: "The guidelines differ, and a good answer says so. NICE NG28 1.15: offer modified-release metformin, an SGLT-2 inhibitor, and subcutaneous semaglutide (Ozempic) up to 1 mg once a week for its cardiovascular, renal and glycaemic benefits (1.15.1); if metformin is contraindicated or not tolerated, offer an SGLT-2 inhibitor and subcutaneous semaglutide (1.15.2). The committee specifically recommended subcutaneous semaglutide rather than any other GLP-1 receptor agonist or tirzepatide (it was the most cost-effective GLP-1 RA with the best clinical results; evidence was not available to evaluate tirzepatide). ADA: in type 2 diabetes with established or high risk of ASCVD, the treatment plan should include medicines with demonstrated benefit to reduce cardiovascular events (e.g., GLP-1 RA and/or SGLT2 inhibitor) irrespective of A1C (9.7), with or without metformin; in established ASCVD or multiple ASCVD risk factors, combined therapy with an SGLT2 inhibitor and a GLP-1 RA with demonstrated cardiovascular benefit may be considered for additive reduction of cardiovascular and kidney events (10.40d). So NICE recommends a fixed triple combination with one named GLP-1 RA as standard, while the ADA recommends either class (and/or both) with demonstrated cardiovascular benefit, does not name a single agent, and does not require metformin."
+  evidence:
+    - source_file: ng28_11_1-15-people-with-atherosclerotic-cardiovascular-disease.md
+      snippet: "For adults with type 2 diabetes and atherosclerotic cardiovascular disease, offer: • modified-release metformin, and • an SGLT-2 inhibitor, and"
+    - source_file: ng28_11_1-15-people-with-atherosclerotic-cardiovascular-disease.md
+      snippet: "subcutaneous semaglutide (Ozempic), up to 1 mg once a week, for its cardiovascular, renal and glycaemic benefits."
+    - source_file: ng28_15_subcutaneous-semaglutide.md
+      snippet: "the committee agreed to specifically recommend subcutaneous semaglutide (Ozempic), up to 1 mg once a week, rather than any other GLP-1 receptor agonist or tirzepatide."
+    - source_file: ada_s9_01_pharmacologic-therapy-for-adults-with-type2-diabetes-recomme.md
+      snippet: "the treatment plan should include medications with demonstrated benefits to reduce cardiovascular events (e.g., glucagon-like peptide 1 receptor agonist [GLP-1 RA]"
+    - source_file: ada_s9_02_glucose-lowering-therapy-for-people-with-cardiovascular-dise.md
+      snippet: "is recommended independent of A1C, with or without metformin use,"
+    - source_file: ada_s10_13_treatment.md
+      snippet: "combined therapy with an SGLT2 inhibitor with demonstrated cardiovascular benefit and a GLP-1 RA with demonstrated cardiovascular benefit may be considered for additive reduction"
+  confidence: high
+  note: "ADA's position appears in S9 recommendations (ada_s9_01), S9 text (ada_s9_02) and S10 (ada_s10_13, 10.40a-d); any of these counts as ADA evidence. NICE rationale is also in ng28_12 (metformin + SGLT-2 as standard initial treatment for ASCVD). The 'ADA does not require metformin' summary rests on 'with or without metformin use' in ada_s9_02."
+
+- id: gold-C-11
+  type: bridge
+  zone: C
+  question: "The AHA/ACC guideline on high blood pressure in adults says its recommended risk equations are also used to set the blood pressure goal for treatment. What goals does it give for adults at increased cardiovascular risk compared with those who are not?"
+  reference_answer: "Section 1.4 recommends PREVENT to estimate 10-year CVD risk for adults with hypertension without clinical CVD in determining both the BP threshold for starting therapy and the BP goal for treatment, pointing to Section 5.2.7 (BP Goal for Patients With Hypertension). Section 5.2.7: increased risk is defined as a 10-year predicted risk for CVD events of >=7.5% using PREVENT. In adults with confirmed hypertension at increased risk, an SBP goal of at least <130 mm Hg, with encouragement to achieve SBP <120 mm Hg, is recommended, and a DBP target of <80 mm Hg is recommended. In adults not at increased risk, an SBP goal of <130 mm Hg with encouragement to achieve <120 mm Hg may be reasonable (to reduce risk of further elevation of BP), and a DBP target of <80 mm Hg may be reasonable. The synopsis adds that achievement of target BP should be based on an average of >=2 readings at >=2 visits."
+  evidence:
+    - source_file: aha_acc_01_1-4-scope-of-the-guideline.md
+      snippet: "in determining the BP threshold for initiation of therapies"
+    - source_file: aha_acc_01_1-4-scope-of-the-guideline.md
+      snippet: "and the BP goal for treatment (Section 5.2.7, “BP Goal for Patients With Hypertension”)."
+    - source_file: aha_acc_05_5-2-7-bp-goal-for-patients-with-hypertension.md
+      snippet: "an SBP goal of at least <130 mm Hg, with encouragement to achieve SBP <120 mm Hg, is recommended"
+    - source_file: aha_acc_05_5-2-7-bp-goal-for-patients-with-hypertension.md
+      snippet: "not at increased risk* for CVD, an SBP goal of <130 mm Hg, with encouragement to achieve SBP <120 mm Hg, may be reasonable"
+    - source_file: aha_acc_05_5-2-7-bp-goal-for-patients-with-hypertension.md
+      snippet: "a DBP target of <80 mm Hg is recommended to reduce the risk of cardiovascular events and total mortality."
+    - source_file: aha_acc_05_5-2-7-bp-goal-for-patients-with-hypertension.md
+      snippet: "*Increased risk is defined as a 10-year predicted risk for CVD events of ≥7.5% using PREVENT."
+    - source_file: aha_acc_05_5-2-7-bp-goal-for-patients-with-hypertension.md
+      snippet: "Achievement of target BP should be based on an average of ≥2 readings at ≥2 visits,"
+  confidence: medium
+  note: "Pointer is internal to AHA/ACC: 1.4 names 'Section 5.2.7, BP Goal for Patients With Hypertension' (5.2.2 recommendation 7 text also points there). aha_acc_05 is tagged zone A only; it is the pointer target, so the checker's zone note is expected. Medium because the 5.2.7 footnote defines increased risk by PREVENT >=7.5% alone, whereas 5.2.2 also counts diabetes and CKD as increased risk; answers should not claim 5.2.7 itself mentions diabetes. The diabetes-specific goal (5.3.1) is covered in gold-A-01/A-08. 1.4 also points to Section 5.2.1, which is NOT in the corpus."
